@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beauty Venus | Propuesta de rediseño</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../contacto-practica.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="contenedor header-contenido">
+        <a href="../../index.html" class="logo">Beauty Venus</a>
+
+        <button class="mini-carrito" id="abrir-carrito" type="button">
+          🛒 <span id="contador-carrito">0</span>
+        </button>
+
+        <nav class="nav">
+          <a href="#inicio">Inicio</a>
+          <a href="#categorias">Categorías</a>
+          <a href="#ventajas">Ventajas</a>
+          <a href="#proceso">Cómo comprar</a>
+          <a href="#contacto">Contacto</a>
+          <a href="#aviso-legal">Aviso legal</a>
+        </nav>
+
+        <a
+          class="boton boton-negro boton-header"
+          href="#aviso-practica" data-contacto-practica
+         aria-label="Ver aviso de contacto de prácticas">
+          Pedir por WhatsApp
+        </a>
+      </div>
+    </header>
+
+    <aside class="panel-carrito" id="panel-carrito" aria-hidden="true">
+      <div class="panel-carrito-cabecera">
+        <h2>Tu carrito</h2>
+        <button
+          class="cerrar-carrito"
+          id="cerrar-carrito"
+          type="button"
+          aria-label="Cerrar carrito"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="carrito-contenido">
+        <ul class="lista-carrito" id="lista-carrito"></ul>
+
+        <p class="carrito-vacio" id="carrito-vacio">
+          Tu carrito está vacío. Añade prendas y te preparo un pedido más apañado que una tienda con
+          dependienta buena.
+        </p>
+      </div>
+
+      <div class="carrito-resumen">
+        <div class="resumen-linea">
+          <span>Total</span>
+          <strong id="total-carrito">0,00 €</strong>
+        </div>
+
+        <div class="carrito-acciones">
+          <button class="boton boton-claro" id="vaciar-carrito" type="button">
+            Vaciar carrito
+          </button>
+
+          <a
+            href="#aviso-practica" data-contacto-practica
+            class="boton boton-negro"
+            id="btn-whatsapp-carrito"
+           aria-label="Ver aviso de contacto de prácticas">
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="overlay-carrito" id="overlay-carrito"></div>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="contenedor hero-grid">
+          <div class="hero-texto">
+            <p class="etiqueta">Moda femenina actual</p>
+
+            <h1>Looks bonitos y compra fácil por WhatsApp</h1>
+
+            <p class="hero-descripcion">
+              Descubre prendas seleccionadas con gusto, consulta dudas al momento y compra de forma
+              más rápida. Menos vueltas, más estilo y una atención cercana.
+            </p>
+
+            <div class="hero-destacados">
+              <span>Envío rápido</span>
+              <span>Novedades frecuentes</span>
+              <span>Atención directa</span>
+            </div>
+
+            <div class="hero-botones">
+              <a
+                href="#aviso-practica" data-contacto-practica
+                class="boton boton-negro"
+               aria-label="Ver aviso de contacto de prácticas">
+                Ver novedades
+              </a>
+
+              <a href="#categorias" class="boton boton-claro">Ver colección</a>
+            </div>
+
+            <div class="mini-urgencia">
+              <strong>Esta semana:</strong> reposición limitada en prendas destacadas. Pregunta
+              disponibilidad antes de que se agoten.
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="tarjeta-imagen principal">
+              <img src="imagenes/coleccion.jpg" alt="Nueva colección Beauty Venus" />
+              <span>Nueva colección</span>
+            </div>
+
+            <div class="tarjetas-secundarias">
+              <div class="tarjeta-imagen secundaria">
+                <img src="imagenes/invitadas.jpg" alt="Looks para invitadas" />
+                <span>Invitadas</span>
+              </div>
+
+              <div class="tarjeta-imagen secundaria">
+                <img src="imagenes/conjuntos.jpg" alt="Conjuntos Beauty Venus" />
+                <span>Conjuntos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ventajas" id="ventajas">
+        <div class="contenedor ventajas-grid">
+          <article class="ventaja">
+            <span class="icono">🚚</span>
+            <h2>Envío rápido</h2>
+            <p>Recibe tus pedidos con rapidez y sin complicaciones.</p>
+          </article>
+
+          <article class="ventaja">
+            <span class="icono">💬</span>
+            <h2>Atención directa</h2>
+            <p>Consulta tallas, combinaciones y disponibilidad por WhatsApp.</p>
+          </article>
+
+          <article class="ventaja">
+            <span class="icono">✨</span>
+            <h2>Novedades frecuentes</h2>
+            <p>Selecciones actuales pensadas para cada temporada y cada ocasión.</p>
+          </article>
+
+          <article class="ventaja">
+            <span class="icono">🖤</span>
+            <h2>Compra más fácil</h2>
+            <p>
+              Una experiencia más clara, más cercana y más orientada a convertir visitas en ventas.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="franja-cta">
+        <div class="contenedor franja-cta-contenido">
+          <div>
+            <p class="etiqueta">Compra directa</p>
+            <h2>¿Te gusta algo?</h2>
+            <p>
+              Escríbenos por WhatsApp y te ayudamos con talla, disponibilidad y pedido sin perder
+              tiempo.
+            </p>
+          </div>
+
+          <a
+            href="#aviso-practica" data-contacto-practica
+            class="boton boton-negro"
+           aria-label="Ver aviso de contacto de prácticas">
+            Hacer pedido
+          </a>
+        </div>
+      </section>
+
+      <section class="categorias" id="categorias">
+        <div class="contenedor">
+          <div class="cabecera-seccion">
+            <p class="etiqueta">Categorías destacadas</p>
+            <h2>Encuentra tu look</h2>
+            <p>
+              Una estructura clara ayuda a encontrar antes lo que buscas y a comprar sin rodeos.
+            </p>
+          </div>
+
+          <div class="categorias-grid">
+            <article class="categoria-card grande">
+              <div class="categoria-texto">
+                <span class="badge-stock">Top ventas</span>
+                <h3>Invitadas</h3>
+                <p>Looks para eventos, celebraciones y ocasiones especiales.</p>
+
+                <button
+                  class="btn-carrito"
+                  type="button"
+                  data-id="1"
+                  data-producto="Invitadas"
+                  data-precio="39.95"
+                >
+                  Añadir al carrito
+                </button>
+
+                <a
+                  href="#aviso-practica" data-contacto-practica
+                  class="enlace-card"
+                 aria-label="Ver aviso de contacto de prácticas">
+                  Pedir por WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <article class="categoria-card">
+              <div class="categoria-texto">
+                <span class="badge-stock">Muy solicitado</span>
+                <h3>Conjuntos</h3>
+                <p>Prendas combinadas para acertar sin complicarte.</p>
+
+                <button
+                  class="btn-carrito"
+                  type="button"
+                  data-id="2"
+                  data-producto="Conjuntos"
+                  data-precio="34.95"
+                >
+                  Añadir al carrito
+                </button>
+
+                <a
+                  href="#aviso-practica" data-contacto-practica
+                  class="enlace-card"
+                 aria-label="Ver aviso de contacto de prácticas">
+                  Consultar ahora
+                </a>
+              </div>
+            </article>
+
+            <article class="categoria-card">
+              <div class="categoria-texto">
+                <span class="badge-stock">Últimas unidades</span>
+                <h3>Tops y bodys</h3>
+                <p>Piezas versátiles para diario y para salir.</p>
+
+                <button
+                  class="btn-carrito"
+                  type="button"
+                  data-id="3"
+                  data-producto="Tops y bodys"
+                  data-precio="24.95"
+                >
+                  Añadir al carrito
+                </button>
+
+                <a
+                  href="#aviso-practica" data-contacto-practica
+                  class="enlace-card"
+                 aria-label="Ver aviso de contacto de prácticas">
+                  Ver disponibilidad
+                </a>
+              </div>
+            </article>
+
+            <article class="categoria-card">
+              <div class="categoria-texto">
+                <span class="badge-stock">Nueva entrada</span>
+                <h3>Denim</h3>
+                <p>Opciones cómodas con un toque actual y juvenil.</p>
+
+                <button
+                  class="btn-carrito"
+                  type="button"
+                  data-id="4"
+                  data-producto="Denim"
+                  data-precio="29.95"
+                >
+                  Añadir al carrito
+                </button>
+
+                <a
+                  href="#aviso-practica" data-contacto-practica
+                  class="enlace-card"
+                 aria-label="Ver aviso de contacto de prácticas">
+                  Quiero verlo
+                </a>
+              </div>
+            </article>
+
+            <article class="categoria-card">
+              <div class="categoria-texto">
+                <span class="badge-stock">Favoritos</span>
+                <h3>Faldas y shorts</h3>
+                <p>Prendas frescas y combinables para un look más dinámico.</p>
+
+                <button
+                  class="btn-carrito"
+                  type="button"
+                  data-id="5"
+                  data-producto="Faldas y shorts"
+                  data-precio="27.95"
+                >
+                  Añadir al carrito
+                </button>
+
+                <a
+                  href="#aviso-practica" data-contacto-practica
+                  class="enlace-card"
+                 aria-label="Ver aviso de contacto de prácticas">
+                  Pedir información
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="urgencia">
+        <div class="contenedor urgencia-caja">
+          <div class="urgencia-texto">
+            <p class="etiqueta">Novedades y stock</p>
+            <h2>Lo más buscado se agota rápido</h2>
+            <p>
+              Algunas tallas y modelos se agotan rápido. Si ves algo que encaja contigo, pregúntanos
+              por WhatsApp y te confirmamos disponibilidad al momento.
+            </p>
+          </div>
+
+          <a
+            href="#aviso-practica" data-contacto-practica
+            class="boton boton-negro"
+           aria-label="Ver aviso de contacto de prácticas">
+            Consultar disponibilidad
+          </a>
+        </div>
+      </section>
+
+      <section class="proceso" id="proceso">
+        <div class="contenedor">
+          <div class="cabecera-seccion">
+            <p class="etiqueta">Cómo comprar</p>
+            <h2>Compra en 3 pasos</h2>
+            <p>La web no solo enseña productos: también acompaña a la clienta hasta el pedido.</p>
+          </div>
+
+          <div class="proceso-grid">
+            <article class="paso-card">
+              <span class="paso-numero">1</span>
+              <h3>Descubre tu estilo</h3>
+              <p>Entras, ves categorías claras y encuentras rápido lo que más te interesa.</p>
+            </article>
+
+            <article class="paso-card">
+              <span class="paso-numero">2</span>
+              <h3>Pregunta por WhatsApp</h3>
+              <p>Consultas talla, disponibilidad o cualquier duda y recibes atención directa.</p>
+            </article>
+
+            <article class="paso-card">
+              <span class="paso-numero">3</span>
+              <h3>Confirma tu pedido</h3>
+              <p>Cierras la compra de forma sencilla, rápida y mucho más cercana.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="confianza">
+        <div class="contenedor">
+          <div class="cabecera-seccion">
+            <p class="etiqueta">Valor de la propuesta</p>
+            <h2>Una web pensada para vender</h2>
+            <p>
+              Esta propuesta no depende solo de verse bonita. Está pensada para generar confianza,
+              facilitar la compra y convertir visitas en conversaciones reales.
+            </p>
+          </div>
+
+          <div class="confianza-grid">
+            <article class="confianza-card">
+              <h3>Imagen más profesional</h3>
+              <p>
+                Una presencia más cuidada transmite seriedad y hace que la tienda parezca más
+                sólida.
+              </p>
+            </article>
+
+            <article class="confianza-card">
+              <h3>Compra más guiada</h3>
+              <p>La usuaria entiende rápido qué puede ver, cómo preguntar y cómo comprar.</p>
+            </article>
+
+            <article class="confianza-card">
+              <h3>Menos dependencia de Instagram</h3>
+              <p>
+                La web crea un escaparate propio y un canal directo para vender sin depender tanto
+                de una sola plataforma.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-final" id="contacto">
+        <div class="contenedor cta-caja">
+          <div>
+            <p class="etiqueta">Contacto directo</p>
+            <h2>Convierte visitas en clientas</h2>
+            <p>
+              Una web más clara y enfocada a la acción puede ayudarte a vender más sin depender
+              tanto de Instagram. Aquí el siguiente paso está claro: ver, preguntar y comprar.
+            </p>
+          </div>
+
+          <div class="cta-acciones">
+            <a
+              href="#aviso-practica" data-contacto-practica
+              class="boton boton-negro boton-cta-secundario"
+             aria-label="Ver aviso de contacto de prácticas">
+              Escribir por WhatsApp
+            </a>
+
+            <a
+              href="#aviso-practica" data-contacto-practica
+              class="boton boton-claro boton-cta-claro"
+             aria-label="Ver aviso de contacto de prácticas">
+              Enviar correo
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="aviso-legal" id="aviso-legal">
+        <div class="contenedor aviso-legal-caja">
+          <p class="etiqueta">Proyecto de prácticas</p>
+          <h2>Información de la demostración</h2>
+          <div class="aviso-texto">
+            <p>Beauty Venus es una propuesta de diseño web de muestra. Los datos de contacto reales se han retirado de esta versión.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-redes">
+      <div class="contenedor footer-redes-contenido">
+        <div class="footer-info">
+          <p class="etiqueta">Redes sociales</p>
+          <h2>Sigue a Beauty Venus también en redes</h2>
+          <p>
+            Instagram y TikTok ayudan a mostrar novedades, looks y contenido diario, mientras la web
+            mantiene un espacio más claro y profesional para vender.
+          </p>
+        </div>
+
+        <div class="footer-enlaces">
+          <a
+            href="#aviso-practica" data-contacto-practica
+            class="enlace-social enlace-social-instagram"
+           aria-label="Ver aviso de contacto de prácticas">
+            <span class="social-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect
+                  x="3"
+                  y="3"
+                  width="18"
+                  height="18"
+                  rx="5"
+                  stroke="currentColor"
+                  stroke-width="2"
+                ></rect>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"></circle>
+                <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"></circle>
+              </svg>
+            </span>
+            <span>Instagram</span>
+          </a>
+
+          <a
+            href="#aviso-practica" data-contacto-practica
+            class="enlace-social enlace-social-tiktok"
+           aria-label="Ver aviso de contacto de prácticas">
+            <span class="social-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M14 4c.6 1.8 1.9 3.1 3.7 3.7V11a6.9 6.9 0 0 1-3.7-1V15a5 5 0 1 1-5-5h.4v3.1H9a1.9 1.9 0 1 0 1.9 1.9V4H14Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+            </span>
+            <span>TikTok</span>
+          </a>
+
+          <a
+            href="#aviso-practica" data-contacto-practica
+            class="enlace-social enlace-social-correo"
+           aria-label="Ver aviso de contacto de prácticas">
+            <span class="social-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect
+                  x="3"
+                  y="5"
+                  width="18"
+                  height="14"
+                  rx="2"
+                  stroke="currentColor"
+                  stroke-width="2"
+                ></rect>
+                <path
+                  d="M4 7l8 6 8-6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </span>
+            <span>Correo</span>
+          </a>
+
+          <a
+            href="#aviso-practica" data-contacto-practica
+            class="enlace-social enlace-social-whatsapp"
+           aria-label="Ver aviso de contacto de prácticas">
+            <span class="social-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M20 11.9c0 4.4-3.6 8-8 8-1.4 0-2.7-.3-3.9-1l-4.1 1 1.1-4A8 8 0 1 1 20 11.9Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                ></path>
+                <path
+                  d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .5.4l.5 1.3c.1.2 0 .4-.1.6l-.4.5c-.1.1-.2.3-.1.5.3.6.8 1.2 1.4 1.7.2.1.4.1.5 0l.5-.4c.2-.1.4-.2.6-.1l1.2.5c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.4.2-1 .4-1.6.3-1-.2-2.3-.8-3.6-2.1-1.3-1.3-1.9-2.6-2.1-3.6-.1-.6.1-1.2.4-1.6Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+            </span>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      class="whatsapp-flotante"
+      href="#aviso-practica" data-contacto-practica
+     aria-label="Ver aviso de contacto de prácticas">
+      <span class="whatsapp-icono">✆</span>
+      <span class="whatsapp-texto">
+        <strong>WhatsApp</strong>
+        <small>Compra aquí</small>
+      </span>
+    </a>
+
+    <a class="volver-portafolio" href="../../index.html">← Volver al portafolio</a>
+
+    <aside id="aviso-practica" class="aviso-practica" tabindex="-1">
+      Proyecto de prácticas. Los enlaces de contacto están desactivados y no se envían mensajes.
+    </aside>
+    <script src="../contacto-practica.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

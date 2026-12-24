@@ -1,0 +1,31 @@
+.aviso-practica {
+  max-width: 70rem;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  color: #233447;
+  background: #edf4f1;
+  border: 1px solid #c5d5cd;
+  border-radius: 12px;
+}
+.aviso-practica-dialogo {
+  width: min(90vw, 430px);
+  padding: 1.5rem;
+  border: 0;
+  border-radius: 16px;
+  color: #142033;
+  background: white;
+  box-shadow: 0 16px 50px #12203340;
+}
+.aviso-practica-dialogo::backdrop { background: #12203380; }
+.aviso-practica-dialogo h2 { font-size: 1.35rem; margin: 0 0 .7rem; }
+.aviso-practica-dialogo p { margin: 0 0 1rem; line-height: 1.5; }
+.aviso-practica-dialogo button {
+  background: #142033;
+  color: white;
+  border: 0;
+  padding: .65rem 1rem;
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+.aviso-practica-dialogo button:focus-visible { outline: 3px solid #16875b; outline-offset: 3px; }

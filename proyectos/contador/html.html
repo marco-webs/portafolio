@@ -19,18 +19,8 @@
   <pre><code id="code"></code></pre>
 </main>
 
-<script>
-  fetch("./index.html")
-    .then(r => r.text())
-    .then(t => {
-      // Eliminar el bloque inyectado por Live Server
-      const limpio = t.replace(/<!-- Code injected by live-server -->[\s\S]*/i, "");
-      document.getElementById("code").textContent = limpio.trim();
-    })
-    .catch(() => {
-      document.getElementById("code").textContent = "No se pudo cargar index.html";
-    });
-</script>
+<script src="fuentes.js"></script>
+<script src="visor.js" data-fuente="html"></script>
 
 
 </body>

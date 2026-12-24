@@ -19,12 +19,8 @@
   <pre><code id="code"></code></pre>
 </main>
 
-<script>
-  fetch("./app.js")
-    .then(r => r.text())
-    .then(t => document.getElementById("code").textContent = t)
-    .catch(() => document.getElementById("code").textContent = "No se pudo cargar app.js");
-</script>
+<script src="fuentes.js"></script>
+<script src="visor.js" data-fuente="js"></script>
 
 </body>
 </html>

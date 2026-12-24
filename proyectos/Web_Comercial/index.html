@@ -14,10 +14,7 @@
   <body>
     <header class="header">
       <div class="contenedor header-contenedor">
-        <a href="#" class="logo">
-          Marco Jiménez
-          <span>· Desarrollo web</span>
-        </a>
+        <a href="#hero" class="logo" aria-label="Ir al inicio"> Marco <span>Web</span> </a>
 
         <nav class="nav">
           <a href="#servicios">Servicios</a>
@@ -30,76 +27,61 @@
     </header>
 
     <main>
-      <section class="hero">
+      <!-- HERO -->
+      <section class="hero" id="hero">
         <div class="contenedor hero-contenedor">
           <div class="hero-texto">
-            <h1>Páginas web que atraen clientes y generan contactos reales</h1>
+            <p class="hero-etiqueta">Diseño web para negocios, comercios y autónomos</p>
+
+            <h1 class="solo-lectores">Páginas web profesionales para negocios locales</h1>
 
             <p class="hero-descripcion">
-              Diseño webs claras, modernas y enfocadas a que tus clientes te encuentren, confíen en
-              tu negocio y te contacten sin complicaciones.
+              Si tu negocio no transmite confianza online, estás perdiendo oportunidades cada día.
+              Te ayudo a tener una web moderna, clara y pensada para que tus clientes entiendan lo
+              que ofreces y te contacten sin complicaciones.
             </p>
 
-            <div class="mini-confianza">
-              <span>✔ Diseño profesional</span>
-              <span>✔ Enfoque en resultados</span>
-              <span>✔ Contacto directo por WhatsApp</span>
+            <div class="hero-confianza">
+              <article class="hero-confianza-item">
+                <strong>Imagen profesional</strong>
+                <span>Tu negocio transmite más seriedad desde el primer vistazo.</span>
+              </article>
+
+              <article class="hero-confianza-item">
+                <strong>Más facilidad para contactar</strong>
+                <span>WhatsApp, estructura clara y mensajes orientados a conversión.</span>
+              </article>
+
+              <article class="hero-confianza-item">
+                <strong>Web pensada para vender mejor</strong>
+                <span>No solo diseño: enfoque real para generar contactos.</span>
+              </article>
             </div>
+
             <div class="hero-botones">
               <a
-                href="https://wa.me/34601863083?text=Hola,%20he%20visto%20tu%20web%20y%20quiero%20información%20sobre%20una%20página%20web"
+                href="https://wa.me/34601863083"
                 class="boton boton-principal"
+                id="botonWhatsappPrincipal"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 Pedir presupuesto
               </a>
 
-              <a href="#proyectos" class="boton-secundario"> Ver ejemplos </a>
+              <a href="#proyectos" class="boton-secundario">Ver ejemplos</a>
             </div>
 
-            <p class="micro-copy">Respuesta en menos de 24 horas</p>
+            <p class="micro-copy">Respuesta en menos de 24 horas · Contacto directo y sin rodeos</p>
           </div>
-          <div class="hero-visual" aria-hidden="true">
-            <div class="hero-card">
-              <div class="hero-card-top">
-                <span class="hero-dot"></span>
-                <span class="hero-dot"></span>
-                <span class="hero-dot"></span>
-              </div>
 
-              <div class="hero-card-barra"></div>
-
-              <div class="hero-card-contenido">
-                <div class="hero-card-izquierda">
-                  <div class="hero-bloque hero-bloque-titulo"></div>
-                  <div class="hero-bloque hero-bloque-texto"></div>
-                  <div class="hero-bloque hero-bloque-texto corto"></div>
-
-                  <div class="hero-mini-tarjetas">
-                    <div class="hero-mini-tarjeta"></div>
-                    <div class="hero-mini-tarjeta"></div>
-                  </div>
-                </div>
-
-                <div class="hero-card-derecha">
-                  <div class="hero-panel">
-                    <div class="hero-panel-circulo"></div>
-                    <div class="hero-panel-linea"></div>
-                    <div class="hero-panel-linea corta"></div>
-                    <div class="hero-panel-boton"></div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="hero-card-footer">
-                <div class="hero-footer-linea"></div>
-                <div class="hero-footer-linea corta"></div>
-              </div>
-            </div>
+          <div class="hero-imagen">
+            <img src="img/hero/hero-web.jpg" alt="Diseño de página web profesional para negocios" />
           </div>
         </div>
       </section>
 
+      <!-- SERVICIOS -->
       <section id="servicios" class="seccion servicios">
         <div class="contenedor">
           <h2>¿Qué puedo ofrecerte?</h2>
@@ -107,156 +89,226 @@
           <div class="grid-servicios">
             <article class="tarjeta-servicio">
               <h3>Web para autónomos</h3>
-              <p>
-                Una página clara y profesional para presentar tus servicios, generar confianza y
-                facilitar el contacto con tus clientes.
-              </p>
+              <p>Una página clara y profesional para presentar tus servicios.</p>
             </article>
 
             <article class="tarjeta-servicio">
               <h3>Web para comercios</h3>
-              <p>
-                Muestra tus productos, tu negocio, tu ubicación y tus datos de contacto de forma
-                visual y bien organizada.
-              </p>
+              <p>Muestra tus productos y datos de contacto de forma visual.</p>
             </article>
 
             <article class="tarjeta-servicio">
               <h3>Landing pages</h3>
-              <p>
-                Páginas pensadas para campañas concretas, promociones o servicios específicos con un
-                objetivo claro.
-              </p>
+              <p>Páginas enfocadas a campañas concretas.</p>
             </article>
 
             <article class="tarjeta-servicio">
               <h3>Rediseño web</h3>
-              <p>
-                Si tu web actual se ve antigua o transmite poca confianza, puedo renovarla con una
-                imagen más moderna y profesional.
-              </p>
+              <p>Modernizo tu web actual para mejorar resultados.</p>
             </article>
           </div>
         </div>
       </section>
 
+      <!-- BENEFICIOS -->
       <section id="beneficios" class="seccion beneficios">
         <div class="contenedor">
-          <h2>Una web útil, no solo bonita</h2>
+          <h2>Ventajas de tener una web bien hecha</h2>
 
           <div class="grid-beneficios">
             <article class="tarjeta-beneficio">
-              <h3>Imagen profesional</h3>
+              <h3>Más confianza</h3>
+              <p>Transmites una imagen más seria y profesional desde el primer vistazo.</p>
+            </article>
+
+            <article class="tarjeta-beneficio">
+              <h3>Más contactos</h3>
               <p>
-                Una buena presencia online transmite seriedad y confianza desde el primer momento.
+                Facilitas que los clientes te escriban o te pidan información sin perder tiempo.
               </p>
             </article>
 
             <article class="tarjeta-beneficio">
-              <h3>Más claridad para el cliente</h3>
-              <p>Tu cliente entiende rápido qué haces, cómo trabajas y cómo puede contactarte.</p>
-            </article>
-
-            <article class="tarjeta-beneficio">
-              <h3>Diseño adaptable</h3>
-              <p>Tu web se verá correctamente en móvil, tablet y ordenador.</p>
-            </article>
-
-            <article class="tarjeta-beneficio">
-              <h3>Enfoque real</h3>
-              <p>La idea no es decorar internet. La idea es ayudarte a conseguir resultados.</p>
+              <h3>Más claridad</h3>
+              <p>Tu negocio explica mejor lo que ofrece y evita dudas innecesarias.</p>
             </article>
           </div>
         </div>
       </section>
 
+      <!-- PROCESO -->
       <section id="proceso" class="seccion proceso">
         <div class="contenedor">
-          <h2>¿Cómo trabajaría contigo?</h2>
+          <h2>Cómo trabajo</h2>
 
           <div class="pasos">
             <article class="paso">
               <span class="numero-paso">01</span>
-              <h3>Hablamos de tu negocio</h3>
-              <p>Entiendo qué necesitas, qué quieres mostrar y qué objetivo debe cumplir tu web.</p>
+              <h3>Escucho tu idea</h3>
+              <p>Me cuentas qué necesitas, qué ofreces y qué objetivo quieres conseguir.</p>
             </article>
 
             <article class="paso">
               <span class="numero-paso">02</span>
-              <h3>Diseño la estructura</h3>
-              <p>Organizo la información para que la web sea clara, visual y fácil de usar.</p>
+              <h3>Diseño una propuesta clara</h3>
+              <p>Organizo la estructura, el diseño y la forma más útil de presentar tu negocio.</p>
             </article>
 
             <article class="paso">
               <span class="numero-paso">03</span>
               <h3>Desarrollo la web</h3>
-              <p>Construyo una página limpia, moderna y adaptada a todos los dispositivos.</p>
+              <p>Construyo una página profesional, clara, adaptable y orientada a resultados.</p>
             </article>
 
             <article class="paso">
               <span class="numero-paso">04</span>
-              <h3>Publicación y revisión</h3>
-              <p>
-                Revisamos juntos el resultado final y dejamos la web lista para mostrarse al
-                público.
-              </p>
+              <h3>La revisamos juntos</h3>
+              <p>Vemos detalles finales y dejamos la web lista para mostrarla con confianza.</p>
             </article>
           </div>
         </div>
       </section>
+
+      <!-- PROYECTOS -->
       <section id="proyectos" class="seccion proyectos">
         <div class="contenedor">
           <h2>Ejemplos de proyectos</h2>
-          <div class="grid-proyectos">
-            <a
-              href="../../../CostitaWeb/index.html"
-              class="tarjeta-proyecto tarjeta-proyecto-enlace"
+
+          <div class="filtros-proyectos">
+            <button type="button" class="boton-filtro activo" data-filtro="todos">Todos</button>
+            <button type="button" class="boton-filtro" data-filtro="portafolio">Portafolio</button>
+            <button type="button" class="boton-filtro" data-filtro="moda">Moda</button>
+            <button type="button" class="boton-filtro" data-filtro="servicios">Servicios</button>
+          </div>
+
+          <div class="grid-proyectos" id="gridProyectos">
+            <article
+              class="tarjeta-proyecto"
+              data-categoria="portafolio"
+              data-titulo="Portafolio principal"
+              data-descripcion="Una vista general de mi trabajo para que puedas ver distintos estilos, estructuras y enfoques según el tipo de negocio."
+              data-imagen="img/proyectos/proyecto-1.jpg"
+              data-enlace="../../index.html"
+              data-tipo="Portafolio profesional"
+              data-problema="Tener varios ejemplos visibles en un solo lugar para transmitir confianza y mostrar capacidad real de trabajo."
+              data-beneficio-1="Permite ver distintos estilos de diseño"
+              data-beneficio-2="Refuerza la imagen profesional"
+              data-beneficio-3="Ayuda a entender qué tipo de web encaja con tu negocio"
+              data-whatsapp="Hola, he visto tu portafolio y quiero hablar contigo sobre una página web para mi negocio."
             >
-              <img src="img/proyectos/proyecto-1.jpg" alt="Proyecto web para profesional" />
+              <a href="../../index.html" class="enlace-tarjeta-proyecto">
+                <img
+                  src="img/proyectos/proyecto-1.jpg"
+                  alt="Vista previa del portafolio principal"
+                  class="imagen-proyecto"
+                />
+              </a>
+
               <div class="tarjeta-proyecto-texto">
-                <h3>Web Costita</h3>
+                <h3>
+                  <a href="../../index.html" class="titulo-proyecto-enlace">Portafolio principal</a>
+                </h3>
+
                 <p>
-                  Página enfocada a mostrar servicios de pintura y facilitar el contacto con
-                  clientes.
+                  Accede a mi portafolio completo para ver más trabajos, prácticas reales y
+                  proyectos en desarrollo.
                 </p>
-                <span class="proyecto-ver-mas">Ver proyecto</span>
-              </div>
-            </a>
 
-            <a href="../../index.html" class="tarjeta-proyecto tarjeta-proyecto-enlace">
-              <img src="img/proyectos/proyecto-2.jpg" alt="Proyecto de portafolio" />
-              <div class="tarjeta-proyecto-texto">
-                <h3>Portafolio personal</h3>
-                <p>Web para presentar proyectos, habilidades y trabajos reales de desarrollo.</p>
-                <span class="proyecto-ver-mas">Ver proyecto</span>
+                <div class="acciones-tarjeta">
+                  <a href="../../index.html" class="texto-enlace">Ir al proyecto</a>
+                  <button type="button" class="boton-ver-detalles">Ver detalles</button>
+                </div>
               </div>
-            </a>
+            </article>
 
-            <article class="tarjeta-proyecto tarjeta-proyecto-proximo">
-              <img src="img/proyectos/proyecto-3.jpg" alt="Diseño web comercial" />
+            <article
+              class="tarjeta-proyecto"
+              data-categoria="moda"
+              data-titulo="Beauty Venus"
+              data-descripcion="Una propuesta visual pensada para una tienda de moda que necesita enseñar mejor sus productos y ofrecer una imagen más atractiva y profesional."
+              data-imagen="img/proyectos/proyecto-2.jpg"
+              data-enlace="../Beauty_Venus_Propuesta/index.html"
+              data-tipo="Tienda de moda"
+              data-problema="Depender demasiado de redes sociales o mostrar los productos sin una estructura clara."
+              data-beneficio-1="Mejora la imagen de marca"
+              data-beneficio-2="Presenta los productos de forma más ordenada"
+              data-beneficio-3="Facilita el contacto y la intención de compra"
+              data-whatsapp="Hola, he visto el ejemplo de Beauty Venus y me interesa una web parecida para mi negocio."
+            >
+              <a href="../Beauty_Venus_Propuesta/index.html" class="enlace-tarjeta-proyecto">
+                <img
+                  src="img/proyectos/proyecto-2.jpg"
+                  alt="Vista previa del proyecto Beauty Venus"
+                  class="imagen-proyecto"
+                />
+              </a>
+
               <div class="tarjeta-proyecto-texto">
-                <h3>Próximo proyecto</h3>
-                <p>Espacio preparado para futuros ejemplos orientados a negocios y autónomos.</p>
-                <span class="proyecto-ver-mas">Muy pronto</span>
+                <h3>
+                  <a href="../Beauty_Venus_Propuesta/index.html" class="titulo-proyecto-enlace">
+                    Beauty Venus
+                  </a>
+                </h3>
+
+                <p>
+                  Propuesta visual enfocada a moda, imagen y experiencia de usuario para una tienda
+                  con identidad propia.
+                </p>
+
+                <div class="acciones-tarjeta">
+                  <a href="../Beauty_Venus_Propuesta/index.html" class="texto-enlace">
+                    Ir al proyecto
+                  </a>
+                  <button type="button" class="boton-ver-detalles">Ver detalles</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="tarjeta-proyecto"
+              data-categoria="servicios"
+              data-titulo="Costita Web"
+              data-descripcion="Una web orientada a servicios, confianza y captación de clientes para un negocio local que necesita explicar bien lo que hace y facilitar el contacto."
+              data-imagen="img/proyectos/proyecto-3.jpg"
+              data-enlace="../CostitaWeb/index.html"
+              data-tipo="Negocio de servicios"
+              data-problema="Tener poca presencia profesional online o depender solo del boca a boca."
+              data-beneficio-1="Transmite mayor confianza"
+              data-beneficio-2="Explica mejor los servicios ofrecidos"
+              data-beneficio-3="Facilita que los clientes contacten rápidamente"
+              data-whatsapp="Hola, he visto el ejemplo de Costita Web y me interesa una web parecida para mi negocio."
+            >
+              <a href="../CostitaWeb/index.html" class="enlace-tarjeta-proyecto">
+                <img
+                  src="img/proyectos/proyecto-3.jpg"
+                  alt="Vista previa del proyecto Costita Web"
+                  class="imagen-proyecto"
+                />
+              </a>
+
+              <div class="tarjeta-proyecto-texto">
+                <h3>
+                  <a href="../CostitaWeb/index.html" class="titulo-proyecto-enlace">
+                    Costita Web
+                  </a>
+                </h3>
+
+                <p>
+                  Ejemplo de web orientada a servicios, confianza y captación de clientes para un
+                  negocio local.
+                </p>
+
+                <div class="acciones-tarjeta">
+                  <a href="../CostitaWeb/index.html" class="texto-enlace">Ir al proyecto</a>
+                  <button type="button" class="boton-ver-detalles">Ver detalles</button>
+                </div>
               </div>
             </article>
           </div>
         </div>
       </section>
-      <section class="seccion cta">
-        <div class="contenedor cta-contenedor">
-          <h2>¿Necesitas una web para tu negocio?</h2>
-          <p>
-            Puedo ayudarte a crear una página profesional, clara y enfocada a mostrar tu trabajo y
-            generar confianza.
-          </p>
 
-          <div class="hero-botones">
-            <a href="#contacto" class="boton boton-principal">Pedir presupuesto</a>
-            <a href="#proyectos" class="boton-secundario">Ver ejemplos</a>
-          </div>
-        </div>
-      </section>
+      <!-- CONTACTO -->
       <section id="contacto" class="seccion contacto">
         <div class="contenedor">
           <h2>Hablemos de tu proyecto</h2>
@@ -264,45 +316,41 @@
           <div class="contacto-grid">
             <div class="contacto-info">
               <h3>Cuéntame qué necesitas</h3>
-              <p>
-                Si tienes un negocio, eres autónomo o quieres mejorar tu presencia online, puedo
-                ayudarte a crear una web clara, profesional y pensada para generar confianza.
-              </p>
-
-              <ul class="contacto-lista">
-                <li><strong>Web clara</strong> para explicar bien tus servicios</li>
-                <li><strong>Diseño profesional</strong> adaptado a móvil y ordenador</li>
-                <li><strong>Enfoque práctico</strong> para facilitar el contacto con clientes</li>
-              </ul>
+              <p>Si tienes un negocio o quieres mejorar tu presencia online, puedo ayudarte.</p>
             </div>
 
-            <form class="formulario-contacto">
+            <form id="formulario" class="formulario-contacto"
+              action="mailto:marco.jimenez.abadia@gmail.com" method="post" enctype="text/plain" novalidate>
               <div class="campo">
                 <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" />
+                <input type="text" id="nombre" name="nombre" required maxlength="100" autocomplete="name" aria-describedby="errorNombre" placeholder="Tu nombre" />
+                <p class="error" id="errorNombre"></p>
               </div>
 
               <div class="campo">
-                <label for="email">Correo electrónico</label>
-                <input type="email" id="email" name="email" placeholder="tuemail@correo.com" />
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required maxlength="254" autocomplete="email" aria-describedby="errorCorreo" placeholder="tuemail@correo.com" />
+                <p class="error" id="errorCorreo"></p>
               </div>
 
               <div class="campo">
                 <label for="mensaje">Mensaje</label>
                 <textarea
                   id="mensaje"
+                  required maxlength="200" aria-describedby="errorMensaje contadorMensaje"
                   name="mensaje"
                   rows="6"
                   placeholder="Cuéntame qué necesitas"
                 ></textarea>
+                <p id="contadorMensaje">0 / 200</p>
+                <p class="error" id="errorMensaje"></p>
               </div>
 
-              <a
-                href="mailto:tuemail@gmail.com?subject=Solicitud%20de%20información%20web&body=Hola,%20me%20gustaría%20información%20sobre%20una%20página%20web."
-                class="boton boton-principal"
-              >
-                Enviar mensaje
-              </a>
+              <button type="submit" class="boton boton-principal">Preparar correo</button>
+
+              <p id="mensajeExito" role="status"></p>
+              <a id="abrirCorreo" class="boton boton-secundario" hidden>Abrir mi aplicación de correo</a>
+              <p>También puedes escribir a <a href="mailto:marco.jimenez.abadia@gmail.com">marco.jimenez.abadia@gmail.com</a>.</p>
             </form>
           </div>
         </div>
@@ -312,18 +360,52 @@
     <footer class="footer">
       <div class="contenedor footer-contenedor">
         <p>&copy; 2026 Marco Jiménez. Diseño y desarrollo web.</p>
-        <a href="../../index.html">Volver al portafolio</a>
       </div>
     </footer>
 
-    <script src="js/main.js"></script>
-    <a
-      href="https://wa.me/34601863083?text=Hola,%20he%20visto%20tu%20web%20y%20quiero%20información%20sobre%20una%20página%20web"
-      class="whatsapp-flotante"
-      target="_blank"
-      aria-label="Contactar por WhatsApp"
-    >
-      WhatsApp
-    </a>
+    <!-- MODAL DE PROYECTOS -->
+    <div class="modal" id="modalProyecto" aria-hidden="true">
+      <div class="modal-overlay" id="modalOverlay"></div>
+
+      <div class="modal-contenido" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+        <button type="button" class="modal-cerrar" id="modalCerrar" aria-label="Cerrar ventana">
+          ×
+        </button>
+
+        <img id="modalImagen" class="modal-imagen" src="" alt="" />
+
+        <div class="modal-texto">
+          <p class="modal-etiqueta" id="modalTipo"></p>
+          <h3 id="modalTitulo"></h3>
+          <p id="modalDescripcion"></p>
+
+          <div class="modal-bloque">
+            <h4>Qué necesidad ayuda a resolver</h4>
+            <p id="modalProblema"></p>
+          </div>
+
+          <div class="modal-bloque">
+            <h4>Qué puede aportar a un negocio como este</h4>
+            <ul class="modal-lista" id="modalListaBeneficios"></ul>
+          </div>
+
+          <div class="modal-acciones">
+            <a id="modalEnlace" class="boton boton-principal modal-boton" href=""> Ver proyecto </a>
+
+            <a
+              id="modalWhatsapp"
+              class="boton boton-secundario modal-boton"
+              href=""
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Hablar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
   </body>
 </html>

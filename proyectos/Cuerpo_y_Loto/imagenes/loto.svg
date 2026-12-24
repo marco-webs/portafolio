@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 570" role="img" aria-labelledby="title desc">
+  <title id="title">Loto sobre un paisaje de agua</title>
+  <desc id="desc">Ilustración botánica en tonos salvia, crema y terracota.</desc>
+  <defs>
+    <linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#dce4cb"/><stop offset="1" stop-color="#a7b99b"/></linearGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff5df"/><stop offset=".58" stop-color="#e7c7a6"/><stop offset="1" stop-color="#b87b62"/></linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#f9e9d0"/><stop offset="1" stop-color="#c88e70"/></linearGradient>
+    <linearGradient id="sun" x2="1" y2="1"><stop stop-color="#f4d8ac"/><stop offset="1" stop-color="#d59d75"/></linearGradient>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".65" fill="#435b43" opacity=".14"/><circle cx="5" cy="5" r=".5" fill="#fff" opacity=".3"/></pattern>
+    <clipPath id="frame"><path d="M22 548V267C22 123 143 22 300 22S578 123 578 267v281Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h600v570H0z"/>
+    <circle cx="397" cy="159" r="77" fill="url(#sun)" opacity=".94"/>
+    <circle cx="397" cy="159" r="86" fill="none" stroke="#f7e5c4" stroke-width="1.2" opacity=".7"/>
+    <path d="M0 317q94-81 197-34t190 8q101-61 213-33v312H0Z" fill="#9bad90"/>
+    <path d="M0 340q104-71 215-27t202-4q92-36 183-18v279H0Z" fill="#899e83"/>
+    <path d="M0 360q118-46 222-15t196-7q94-30 182-13v245H0Z" fill="#738d78"/>
+    <path d="M0 388q130-35 247-9t202-4q83-19 151-11v206H0Z" fill="#657f70"/>
+    <g fill="none" stroke="#d6ddbd" opacity=".68" stroke-linecap="round">
+      <path d="M12 414q92-15 177-2m225-5q89-15 171-9M30 435q92-13 147-7m277-3q69-9 135-7M1 461q91-17 163-11m300-3q60-8 128-7"/>
+      <path d="M47 480q66-9 124-7m284-2q74-10 124-8M12 507q83-15 146-11m313-4q68-7 121-4M33 533q91-15 153-9m256 0q68-10 145-8"/>
+    </g>
+    <g fill="none" stroke="#516c53" stroke-width="2" opacity=".75">
+      <path d="M74 397q14-94 79-171M75 382q-19-58-43-79m55 42q14-50 47-76"/>
+      <path d="M95 327q-26-5-42-34 28 1 42 34Zm18-39q-20-10-25-37 23 10 25 37Zm20-37q-9-23 4-43 8 21-4 43Zm-37 76q27-7 46-32-31 4-46 32Zm21-41q27-8 42-35-27 4-42 35ZM63 352q-24-9-36-32 26 5 36 32Z"/>
+    </g>
+    <g stroke="#946c55" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M300 392Q246 321 299 213q54 107 1 179Z" fill="url(#petal)"/>
+      <path d="M298 391Q221 352 227 238q76 47 71 153Z" fill="url(#petal)"/>
+      <path d="M302 391q77-39 71-153-76 47-71 153Z" fill="url(#petal)"/>
+      <path d="M300 393Q206 385 179 278q91 29 121 115Z" fill="url(#petal)"/>
+      <path d="M300 393q94-8 121-115-91 29-121 115Z" fill="url(#petal)"/>
+      <path d="M302 397q-93 14-148-71 91 5 148 71Z" fill="url(#front)"/>
+      <path d="M298 397q93 14 148-71-91 5-148 71Z" fill="url(#front)"/>
+      <path d="M300 402q-55-10-73-89 54 28 73 89Z" fill="url(#front)"/>
+      <path d="M300 402q55-10 73-89-54 28-73 89Z" fill="url(#front)"/>
+      <path d="M300 404q-35-29 0-98 35 69 0 98Z" fill="url(#front)"/>
+    </g>
+    <g fill="none" stroke="#a77c63" stroke-width="1.15" opacity=".8" stroke-linecap="round">
+      <path d="M300 377q-13-53 0-143m-8 143q-34-43-56-116m71 115q34-44 56-115m-74 123q-53-27-93-83m115 83q53-27 93-83m-110 89q-58-14-115-48m129 48q58-14 115-48m-124 53q-21-26-39-62m44 63q21-26 39-62m-34 66q10-32 0-70"/>
+    </g>
+    <g fill="none" stroke="#e5ddc1" opacity=".8" stroke-width="1.3">
+      <ellipse cx="300" cy="410" rx="100" ry="12"/><ellipse cx="300" cy="413" rx="137" ry="20"/>
+    </g>
+    <path fill="url(#grain)" d="M0 0h600v570H0z" opacity=".48"/>
+  </g>
+  <path d="M22 548V267C22 123 143 22 300 22S578 123 578 267v281Z" fill="none" stroke="#899d7f" stroke-width="1.5"/>
+  <path d="M10 557h580" stroke="#a4b294" stroke-width="1.2"/>
+</svg>

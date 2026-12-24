@@ -19,12 +19,8 @@
   <pre><code id="code"></code></pre>
 </main>
 
-<script>
-  fetch("./style.css")
-    .then(r => r.text())
-    .then(t => document.getElementById("code").textContent = t)
-    .catch(() => document.getElementById("code").textContent = "No se pudo cargar style.css");
-</script>
+<script src="fuentes.js"></script>
+<script src="visor.js" data-fuente="css"></script>
 
 </body>
 </html>

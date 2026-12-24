@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Propuesta de web para Cuerpo y Loto, un espacio de masajes relajantes.">
+  <title>Cuerpo y Loto | Masajes relajantes</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/configuracion.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/whatsapp.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="envoltorio barra">
+      <a class="marca" href="#inicio" aria-label="Cuerpo y Loto, inicio">
+        <img class="simbolo" src="imagenes/logo-cuerpo-y-loto.png" alt="" width="43" height="48">
+        <span>Cuerpo <i>y</i> Loto</span>
+      </a>
+      <nav class="nav-escritorio" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a><a href="#espacio">El espacio</a><a href="#preguntas">Preguntas</a><a href="#whatsapp">WhatsApp</a>
+      </nav>
+      <a class="boton boton-cabecera" href="#cita">Preparar cita</a>
+      <details class="nav-movil">
+        <summary>Menú</summary>
+        <nav aria-label="Navegación móvil">
+          <a href="#servicios">Servicios</a><a href="#espacio">El espacio</a><a href="#preguntas">Preguntas</a><a href="#whatsapp">WhatsApp</a><a href="#cita">Preparar cita</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero envoltorio" id="inicio">
+      <div class="hero-texto">
+        <p class="etiqueta"><span class="punto"></span> Bienestar y relajación</p>
+        <h1>Un espacio para el masaje y la calma</h1>
+        <p class="entradilla">Conoce una propuesta de masajes relajantes pensada para dedicarte un momento de descanso.</p>
+        <div class="acciones">
+          <a class="boton" href="#servicios">Explorar servicios <span aria-hidden="true">↗</span></a>
+          <a class="enlace" href="#whatsapp" data-contacto="info">Consultar por WhatsApp <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="nota-hero">Propuesta conceptual para el proyecto de Manu</p>
+      </div>
+      <figure class="hero-arte">
+        <img src="imagenes/logo-cuerpo-y-loto.png" alt="Logotipo de Cuerpo y Loto, con la figura de un hombre de espaldas sobre una flor de loto" width="1159" height="1357">
+        <figcaption><span>Identidad visual</span><span>Cuerpo y Loto</span></figcaption>
+      </figure>
+    </section>
+    <section class="servicios bloque" id="servicios">
+      <div class="envoltorio">
+        <div class="cabecera-seccion">
+          <div><p class="etiqueta"><span class="punto"></span> Servicios</p><h2>Opciones de masaje</h2></div>
+          <p>Ejemplos de sesiones para explorar el diseño. Las duraciones son orientativas.</p>
+        </div>
+        <div class="rejilla-servicios">
+          <article class="servicio">
+            <div class="icono">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 12q-2 8-11 13-4 4-2 14l5 14m28-41q2 8 11 13 4 4 2 14l-5 14M23 15q9 8 18 0M32 25v29M20 29q3 10 8 13m16-13q-3 10-8 13"/></g></svg>
+            </div>
+            <p class="duracion">30 min · Ejemplo</p>
+            <h3>Espalda y hombros</h3>
+            <p>Una sesión centrada en la espalda y los hombros para disfrutar de una pausa relajante.</p>
+            <a class="enlace" href="#cita" data-servicio="espalda">Elegir servicio <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="servicio">
+            <div class="icono">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M29 12q-6-4-10 3-3 6-2 15-1 8-7 16-5 9 3 12 7 3 14-4 9-7 10-17 1-8-4-13-3-4-4-12Z"/><path d="M43 8q6-2 10 4 4 6 3 15 0 8 5 14 4 8-3 11-7 2-13-4-7-7-8-15m-17 2q6-2 11 0m13-9q5-2 10 0"/></g></svg>
+            </div>
+            <p class="duracion">25 min · Ejemplo</p>
+            <h3>Pies</h3>
+            <p>Una propuesta de masaje relajante para los pies después de una jornada larga.</p>
+            <a class="enlace" href="#cita" data-servicio="pies">Elegir servicio <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="servicio">
+            <div class="icono">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M32 48Q13 30 32 10q19 20 0 38Z"/><path d="M32 48Q8 43 7 22q20 3 25 26Zm0 0q24-5 25-26-20 3-25 26Z"/><path d="M32 49Q8 53 3 36q20 1 29 13Zm0 0q24 4 29-13-20 1-29 13Z"/></g></svg>
+            </div>
+            <p class="duracion">50 min · Ejemplo</p>
+            <h3>Sesión de relajación</h3>
+            <p>Una sesión más larga que combina zonas de masaje según la propuesta acordada.</p>
+            <a class="enlace" href="#cita" data-servicio="relajacion">Elegir servicio <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="espacio envoltorio" id="espacio">
+      <div class="sello" aria-hidden="true">
+        <svg viewBox="0 0 160 160"><g fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="80" cy="80" r="66"/><circle cx="80" cy="80" r="58" stroke-dasharray="2 5"/>
+          <path d="M80 108Q54 79 80 46q26 33 0 62Zm0 0Q42 102 37 68q32 4 43 40Zm0 0q38-6 43-40-32 4-43 40Z"/>
+          <path d="M80 110Q43 116 29 92q33 0 51 18Zm0 0q37 6 51-18-33 0-51 18Z"/>
+        </g></svg>
+      </div>
+      <div>
+        <p class="etiqueta"><span class="punto"></span> El espacio</p>
+        <h2>Una propuesta cercana y tranquila</h2>
+        <p>Esta web imagina cómo podría presentarse el proyecto de Manu. La idea es explicar cada servicio con claridad y facilitar la preparación de una cita.</p>
+      </div>
+    </section>
+    <section class="preguntas bloque" id="preguntas">
+      <div class="envoltorio preguntas-grid">
+        <div><p class="etiqueta"><span class="punto"></span> Información</p><h2>Preguntas frecuentes</h2></div>
+        <div class="lista-preguntas">
+          <details><summary>¿Qué servicios se muestran?</summary><p>Masaje de espalda y hombros, masaje de pies y una sesión de relajación. Son ejemplos para esta propuesta.</p></details>
+          <details><summary>¿Cómo funciona la cita?</summary><p>Elige un servicio, un día y una hora de ejemplo. Podrás revisar la solicitud en pantalla.</p></details>
+          <details><summary>¿Se confirma una reserva?</summary><p>Puedes preparar un mensaje de WhatsApp con tus datos. La cita queda pendiente de la confirmación de Manu.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="cita envoltorio" id="cita">
+      <div>
+        <p class="etiqueta"><span class="punto"></span> Citas</p>
+        <h2>Prepara una solicitud</h2>
+        <p>Prueba el formulario y revisa cómo quedaría una solicitud de cita.</p>
+        <p class="aviso">El resumen se prepara en tu dispositivo. Puedes continuar a WhatsApp para enviar la solicitud. Manu confirmará la disponibilidad.</p>
+      </div>
+      <div class="formulario">
+        <noscript>Activa JavaScript para probar la solicitud de ejemplo.</noscript>
+        <form id="form-cita">
+          <fieldset id="campos-cita" disabled>
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" autocomplete="given-name" minlength="2" maxlength="80" required placeholder="Tu nombre">
+            <label for="servicio">Servicio</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">Selecciona un servicio</option>
+              <option value="espalda">Espalda y hombros</option>
+              <option value="pies">Pies</option>
+              <option value="relajacion">Sesión de relajación</option>
+            </select>
+            <div class="campos-dobles">
+              <div><label for="fecha">Día preferido</label><input id="fecha" name="fecha" type="date" required></div>
+              <div><label for="hora">Hora de ejemplo</label><select id="hora" name="hora" required>
+                <option value="">Elige una hora</option><option>10:00</option><option>12:00</option><option>16:00</option><option>18:00</option>
+              </select></div>
+            </div>
+            <button class="boton" type="submit">Revisar solicitud</button>
+          </fieldset>
+          <p id="error-cita" class="error-cita" role="alert" hidden></p>
+        </form>
+        <div id="resumen" class="resumen" hidden tabindex="-1" aria-live="polite">
+          <h3>Solicitud de ejemplo</h3>
+          <dl><div><dt>Nombre</dt><dd id="res-nombre"></dd></div><div><dt>Servicio</dt><dd id="res-servicio"></dd></div><div><dt>Fecha</dt><dd id="res-fecha"></dd></div><div><dt>Hora</dt><dd id="res-hora"></dd></div></dl>
+          <p>Todavía no has enviado la solicitud. Puedes prepararla para WhatsApp.</p>
+          <button type="button" class="enlace" id="editar">Editar datos</button>
+          <a class="enlace" id="whatsapp-desde-cita" href="#whatsapp">Preparar mensaje de WhatsApp →</a>
+        </div>
+      </div>
+    </section>
+    <section class="contacto-whatsapp bloque" id="whatsapp">
+      <div class="envoltorio preguntas-grid">
+        <div>
+          <p class="etiqueta"><span class="punto"></span> Contacto</p>
+          <h2>Escríbenos por WhatsApp</h2>
+          <p>Elige si quieres solicitar una cita o pedir información. Podrás revisar el mensaje antes de enviarlo desde WhatsApp.</p>
+        </div>
+        <div class="formulario">
+          <div class="tipos-contacto" aria-label="Motivo del mensaje">
+            <button type="button" class="opcion-contacto" data-motivo="cita" aria-pressed="false">Solicitar cita</button>
+            <button type="button" class="opcion-contacto" data-motivo="info" aria-pressed="true">Pedir información</button>
+          </div>
+          <label for="mensaje-whatsapp">Mensaje</label>
+          <textarea id="mensaje-whatsapp" rows="5" maxlength="1000">Hola, me gustaría recibir información sobre los masajes. Gracias.</textarea>
+          <p id="aviso-whatsapp" class="aviso" role="status">El número de Manu todavía no está configurado. El envío está desactivado.</p>
+          <a id="abrir-whatsapp" class="boton accion-whatsapp" target="_blank" rel="noopener noreferrer" hidden>Abrir WhatsApp</a>
+          <button type="button" class="enlace copiar-mensaje" id="copiar-mensaje">Copiar mensaje</button>
+          <noscript><p>Activa JavaScript para preparar el mensaje.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="envoltorio pie-interior"><strong>Cuerpo y Loto</strong><span>Proyecto conceptual de portafolio</span><a href="#inicio">Volver arriba ↑</a></div>
+  </footer>
+</body>
+</html>
