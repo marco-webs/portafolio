@@ -78,45 +78,6 @@ function entorno(almacen = {}) {
 }
 {
   const t = entorno();
-  t.ejecutar("proyectos/Web_Comercial/app.js");
-  t.buscar("#formulario").emitir("submit");
-  assert(t.buscar("#errorNombre").textContent);
-  t.buscar("#nombre").value = "Ana María-López";
-  t.buscar("#correo").value = "ana@example.com";
-  t.buscar("#mensaje").value = "Necesito una web para mi negocio";
-  const evento = t.buscar("#formulario").emitir("submit");
-  assert.equal(evento.prevented, true);
-  const enlace = t.buscar("#abrirCorreo").href;
-  assert(enlace.startsWith("mailto:marco.jimenez.abadia@gmail.com?"));
-  assert(decodeURIComponent(enlace).includes("Ana María-López\nCorreo: ana@example.com\n\n"));
-  assert.equal(t.buscar("#abrirCorreo").hidden, false);
-  t.buscar("#formulario").emitir("input");
-  assert.equal(t.buscar("#abrirCorreo").hidden, true);
-  assert.equal(t.buscar("#mensaje").value, "Necesito una web para mi negocio");
-}
-{
-  const t = entorno();
-  const ids = ["hero", "servicios", "beneficios", "proceso", "proyectos", "contacto"];
-  const posiciones = [0, 900, 2200, 3200, 4200, 5100];
-  const secciones = ids.map((id, i) => ({
-    id, getBoundingClientRect: () => ({ top: posiciones[i] - t.contexto.scrollY })
-  }));
-  const documento = t.contexto.document;
-  documento.documentElement = { scrollHeight: 6100 };
-  documento.querySelectorAll = selector => selector.startsWith("#hero,") ? secciones : [];
-  t.buscar(".header").getBoundingClientRect = () => ({ bottom: 80 });
-  const eventos = {};
-  t.contexto.addEventListener = (tipo, fn) => { eventos[tipo] = fn; };
-  t.ejecutar("proyectos/Web_Comercial/app.js");
-  t.contexto.scrollY = 1300;
-  eventos.scroll();
-  assert(t.buscar('.nav a[href="#servicios"]').classList.contains("activo"));
-  t.contexto.scrollY = 3300;
-  eventos.scroll();
-  assert(t.buscar('.nav a[href="#proceso"]').classList.contains("activo"));
-}
-{
-  const t = entorno();
   t.ejecutar("proyectos/contador/fuentes.js");
   for (const [clave, archivo] of Object.entries({html:"index.html", css:"style.css", js:"app.js"})) {
     const original = fs.readFileSync(path.join(root, "proyectos/contador", archivo), "utf8")

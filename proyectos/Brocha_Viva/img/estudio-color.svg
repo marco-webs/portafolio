@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" role="img" aria-labelledby="title desc">
+  <title id="title">Estudio de color y pintura</title>
+  <desc id="desc">Ilustración arquitectónica de un arco color terracota, una pared verde y un rodillo de pintura.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f9e9cc"/><stop offset="1" stop-color="#d8ae83"/></linearGradient>
+    <linearGradient id="green" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8eaa96"/><stop offset=".58" stop-color="#557c6d"/><stop offset="1" stop-color="#345e53"/></linearGradient>
+    <linearGradient id="clay" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e49370"/><stop offset=".48" stop-color="#b95e40"/><stop offset="1" stop-color="#8f442f"/></linearGradient>
+    <linearGradient id="inside" x1="0" x2="1" y1="0" y2=".7"><stop stop-color="#6e3427"/><stop offset=".24" stop-color="#9e5037"/><stop offset=".8" stop-color="#d9835c"/><stop offset="1" stop-color="#e29a74"/></linearGradient>
+    <linearGradient id="floor" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#e8c19a"/><stop offset="1" stop-color="#a57755"/></linearGradient>
+    <linearGradient id="roll" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e9b18b"/><stop offset=".45" stop-color="#c57852"/><stop offset="1" stop-color="#925135"/></linearGradient>
+    <linearGradient id="handle" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#354840"/><stop offset=".55" stop-color="#172e2a"/><stop offset="1" stop-color="#0e201c"/></linearGradient>
+    <pattern id="grain" width="160" height="160" patternUnits="userSpaceOnUse"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter><rect width="160" height="160" filter="url(#noise)" opacity=".16"/></pattern>
+    <filter id="shadow" x="-35%" y="-35%" width="180%" height="190%"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="soft" x="-20%" y="-20%" width="150%" height="150%"><feGaussianBlur stdDeviation="4"/></filter>
+    <clipPath id="frame"><rect width="760" height="620" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="760" height="620" fill="url(#wall)"/>
+    <path d="M0 0H221V439L0 522Z" fill="url(#green)"/>
+    <path d="M220 0H229V437L220 440Z" fill="#466a5d" opacity=".65"/>
+    <path d="M230 0H760V468L230 436Z" fill="url(#wall)"/>
+    <path d="M0 520L221 438L760 466V620H0Z" fill="url(#floor)"/>
+    <g fill="none" stroke="#78583e" stroke-width="1.5" opacity=".24">
+      <path d="M221 440L15 620M298 445L140 620M376 449L277 620M459 453L418 620M540 458L560 620M625 462L708 620"/>
+      <path d="M0 554L760 503M0 595L760 550"/>
+    </g>
+    <path d="M465 449V190c0-104 78-166 160-158 86 8 139 77 139 165v269Z" fill="#73503d" opacity=".25" filter="url(#shadow)"/>
+    <path d="M421 447V202c0-103 70-179 166-179 95 0 169 78 169 178v266Z" fill="url(#clay)"/>
+    <path d="M451 450V206c0-91 59-154 139-154 77 0 137 66 137 151v260Z" fill="url(#inside)"/>
+    <path d="M451 450V206c0-91 59-154 139-154 26 0 50 8 70 24-19-9-39-13-57-13-74 0-125 63-125 146v244Z" fill="#683729" opacity=".35"/>
+    <path d="M479 454L727 463L727 348L479 430Z" fill="#e69a72" opacity=".35"/>
+    <path d="M0 104L204 17L204 42L0 148Z M0 185L204 77L204 94L0 218Z" fill="#d5ddbc" opacity=".16"/>
+    <path d="M0 310L183 177L183 189L0 335Z" fill="#e4e6cd" opacity=".12"/>
+    <path d="M240 0L393 0L760 257V282Z" fill="#fff3d4" opacity=".16"/>
+    <rect width="760" height="620" fill="url(#grain)" opacity=".37" style="mix-blend-mode:multiply"/>
+    <!-- Tarjetas de muestras sobre el suelo -->
+    <g transform="translate(48 474) rotate(-13)">
+      <rect x="4" y="6" width="152" height="108" rx="5" fill="#4d3427" opacity=".35" filter="url(#soft)"/>
+      <rect width="152" height="108" rx="5" fill="#f3e5cb"/>
+      <rect x="9" y="9" width="134" height="25" rx="2" fill="#a8b99a"/>
+      <rect x="9" y="39" width="134" height="25" rx="2" fill="#6c8c78"/>
+      <rect x="9" y="69" width="134" height="25" rx="2" fill="#456c5e"/>
+    </g>
+    <g transform="translate(167 500) rotate(9)">
+      <rect x="4" y="6" width="128" height="88" rx="4" fill="#4d3427" opacity=".3" filter="url(#soft)"/>
+      <rect width="128" height="88" rx="4" fill="#f8ead2"/>
+      <rect x="8" y="8" width="112" height="20" rx="2" fill="#e6ab83"/>
+      <rect x="8" y="33" width="112" height="20" rx="2" fill="#c87952"/>
+      <rect x="8" y="58" width="112" height="20" rx="2" fill="#a55539"/>
+    </g>
+    <!-- Rodillo de pintura -->
+    <g transform="translate(426 492) rotate(-20)">
+      <ellipse cx="70" cy="50" rx="163" ry="25" fill="#523827" opacity=".32" filter="url(#shadow)"/>
+      <path d="M170 8h20q12 0 12 13v31q0 12-13 12h-64q-10 0-10 11v17" fill="none" stroke="#4b5148" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M170 6h20q10 0 10 14v29q0 12-13 12h-62q-12 0-12 14v15" fill="none" stroke="#c7c5ad" stroke-width="4" stroke-linecap="round"/>
+      <rect x="-2" y="-18" width="177" height="49" rx="13" fill="url(#roll)"/>
+      <rect x="-2" y="-18" width="177" height="49" rx="13" fill="url(#grain)" opacity=".7"/>
+      <ellipse cx="171" cy="6.5" rx="7" ry="21" fill="#955438"/>
+      <ellipse cx="172" cy="6.5" rx="3.5" ry="10" fill="#483a30"/>
+      <rect x="102" y="86" width="24" height="70" rx="11" fill="url(#handle)"/>
+      <path d="M109 95v47" stroke="#829783" stroke-width="2" opacity=".45"/>
+    </g>
+    <rect x=".5" y=".5" width="759" height="619" rx="22" fill="none" stroke="#876b52" stroke-opacity=".23"/>
+  </g>
+</svg>

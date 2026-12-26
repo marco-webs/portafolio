@@ -1,95 +1,79 @@
-# Portafolio de Marco — versión corregida
+# Portafolio de Marco
 
-Copia de trabajo basada en los dos ZIP originales. Los originales se conservan.
+Versión 8 de trabajo. Esta copia es local y todavía no se ha publicado.
 
 ## Abrir en Windows
 
-Extrae el ZIP completo en una carpeta nueva. Abre el archivo index.html de esta carpeta. Desde Proyectos puedes entrar en Web Comercial y los ejercicios.
-
-También puedes usar un servidor local desde esta carpeta con:
+Extrae el ZIP completo en una carpeta nueva y abre index.html. Conserva la estructura de carpetas. Para probar con un servidor local, abre una terminal en la carpeta principal y ejecuta
 
     py -m http.server 8000
 
-Después abre http://localhost:8000.
+Visita http://localhost:8000. Detén el servidor con Ctrl+C.
 
-## Correcciones
+## PideTuWeb
 
-- Contador funcional con límites de 0 a 10, clics, últimos diez cambios y guardado local cuando el navegador lo permite. Reiniciar borra el estado del ejercicio.
-- Los visores del contador cargan una copia de los archivos sin usar fetch. Funcionan también desde una carpeta local.
-- Web Comercial actualiza el menú al desplazarse, incluso en secciones largas.
-- El formulario valida los campos y prepara un enlace de correo para revisarlo y enviarlo desde la aplicación de correo del visitante. No hay servidor de envío. Los campos se conservan mientras se revisa el correo.
-- Las animaciones respetan la preferencia de movimiento reducido.
+La antigua Web Comercial se presenta como PideTuWeb. La imagen principal incluye un dibujo inspirado en el Arco de la Rosa de Marchena, adaptado a las pantallas de escritorio y móvil. Es una interpretación visual, no una reproducción exacta del monumento. Su carpeta se conserva para mantener la dirección existente. La web incluye una imagen de estudio, símbolo SVG, tema claro u oscuro, filtros de proyectos, diálogo de detalles y preparación de consultas. Cuerpo y Loto y Brocha Viva figuran en Servicios y en Todos.
 
-El destino del formulario es marco.jimenez.abadia@gmail.com. Revisa esa dirección y el número de WhatsApp de Web Comercial antes de publicar. Comprueba también los derechos de uso de las imágenes.
+El formulario prepara un texto editable. Abrir correo o WhatsApp depende de la decisión del visitante y de sus aplicaciones. No existe un servidor que reciba formularios. Revisa los destinatarios en proyectos/Web_Comercial/js/contacto.js antes de publicar.
 
-La ficha de Costita sigue pendiente de sus archivos originales.
+La barra Volver al portafolio aparece al entrar desde un enlace del portafolio. Las direcciones directas de ENLACES.md abren las webs sin esa barra. Si un navegador restringe el historial en archivos locales, usa el servidor local para comprobar la navegación.
 
-## Pruebas
+## Navegación y sonido de PideTuWeb
 
-Con Node.js y Python 3 instalados, desde esta carpeta:
+La portada tiene menos espacio vertical y adapta la ilustración a la altura disponible en escritorio. Servicios y Proceso ocupan como mínimo el área visible bajo la cabecera cuando hay espacio suficiente. En pantallas pequeñas el contenido crece de forma natural. Los saltos tienen en cuenta la altura real de la cabecera. Volver arriba lleva al inicio completo, incluida la barra de regreso si se entró desde el portafolio.
 
-    node pruebas/interacciones.cjs
-    py pruebas/enlaces.py
+El sonido de confirmación está desactivado al abrir la página. El botón Sonido lo activa o desactiva para esa visita. Se emite una señal breve al pulsar botones y enlaces, sin sonido al pasar el ratón. El navegador o el dispositivo pueden silenciarla.
 
-Son pruebas de lógica con elementos simulados y comprobaciones de rutas. La revisión visual en un navegador y el envío real de un correo siguen pendientes.
+## Visor de código
 
-## Actualizar los visores
+En Código de PideTuWeb se puede elegir Vista, HTML, CSS o JS. Los selectores de archivo muestran también los módulos auxiliares y los archivos compartidos. El visor usa una copia generada para funcionar al abrir index.html desde Windows. El archivo js/fuentes.js es generado y se excluye del propio visor para evitar recursión.
 
-Si editas index.html, style.css o app.js de la raíz, o los archivos equivalentes del contador, ejecuta:
+Después de editar cualquier HTML, CSS o JS de PideTuWeb, o los archivos compartidos que aparecen en el visor, ejecuta desde la carpeta principal
 
     py herramientas/generar_fuentes.py
 
-## Contactos de las prácticas
+## Archivos y aprendizaje
 
-Los proyectos de muestra tienen sus contactos externos desactivados. En Beauty Venus, los botones de WhatsApp, correo y redes muestran un aviso de prácticas. El carrito sigue funcionando de forma local. La sección de información de la demostración no contiene los datos personales del aviso anterior.
+- proyectos/Web_Comercial/index.html contiene la estructura.
+- proyectos/Web_Comercial/css/style.css contiene el diseño y los temas.
+- proyectos/Web_Comercial/app.js contiene las interacciones.
+- proyectos/Web_Comercial/js/tema.js aplica la preferencia al cargar.
+- proyectos/Web_Comercial/img contiene el símbolo y la ilustración.
 
-Web Comercial conserva sus datos de contacto originales. Confirma que su número y correo son los que deseas publicar.
+La guía PDF de PideTuWeb se entrega por separado para estudiar las novedades. No se han comparado los conceptos con los apuntes personales de Marco.
 
-Para añadir un contacto de muestra en otro proyecto, utiliza un enlace a #aviso-practica con el atributo data-contacto-practica e incluye proyectos/contacto-practica.js y su hoja de estilos. El aviso debe existir en la página como alternativa si JavaScript está desactivado.
+## Comprobar cambios
 
-Las comprobaciones de contactos se ejecutan desde la carpeta principal con:
+Desde la carpeta principal, con Node.js y Python 3
 
+    node pruebas/pidetuweb.cjs
+    node pruebas/pidetuweb_interfaz.cjs
+    node pruebas/pidetuweb_navegacion.cjs
+    node pruebas/origen_portafolio.cjs
+    node pruebas/portada.cjs
+    node pruebas/brocha_viva.cjs
+    node pruebas/interacciones.cjs
     node pruebas/contactos_practica.cjs
+    node pruebas/cuerpo_y_loto.cjs
+    node pruebas/whatsapp.cjs
+    py pruebas/enlaces.py
     py pruebas/contactos.py
 
-## Publicación
+Las pruebas de lógica usan elementos simulados. Las de rutas revisan archivos y anclas locales. La prueba opcional pruebas/pidetuweb_navegador.cjs requiere Playwright y Chromium. Ejecútala con node pruebas/pidetuweb_navegador.cjs cuando estén instalados. No envía mensajes.
 
-Cuando revises los datos de contacto y las imágenes, sube el contenido de esta carpeta a la raíz del repositorio. En GitHub Pages selecciona Settings → Pages → Deploy from a branch → main / (root). Esta copia todavía no está publicada.
+Después de editar index.html, style.css o app.js de la raíz, regenera el visor
 
-## Cuerpo y Loto
+    py herramientas/generar_fuentes.py
 
-Nuevo proyecto conceptual de masajes relajantes, accesible desde la tarjeta del portafolio. Su nombre, servicios y duraciones son propuestas pendientes de acordar con Manu.
+La misma utilidad regenera el visor del contador.
 
-La carpeta proyectos/Cuerpo_y_Loto contiene index.html, css/style.css, js/app.js e imagenes/logo-cuerpo-y-loto.png. El logotipo transparente adapta la imagen facilitada y está pendiente de validación por Manu. La ilustración anterior se conserva en imagenes/loto.svg. Los archivos son locales y no requieren conexión. El formulario prepara una solicitud en pantalla. El visitante puede abrir WhatsApp y enviarla a Manu. La web no almacena datos ni reserva horas automáticamente.
+## Antes de publicar
 
-Para probarlo, abre index.html de la raíz, entra en Cuerpo y Loto, elige un servicio y revisa una solicitud. También puedes abrir directamente proyectos/Cuerpo_y_Loto/index.html.
+1. Revisa los datos de contacto de PideTuWeb y la configuración de WhatsApp de Cuerpo y Loto. Los datos incluidos en el código público serán visibles.
+2. Confirma los datos, servicios y autorización del contacto de Cuerpo y Loto con Manu. Es una propuesta conceptual y no reserva horas automáticamente.
+3. Revisa los derechos de las imágenes de todos los proyectos. Sustituye las referencias de Brocha Viva que tengan marcas de agua por imágenes propias o con licencia. Su contacto está vacío en proyectos/Brocha_Viva/js/configuracion.js.
+4. Revisa móvil, escritorio, teclado y enlaces. Haz una copia de la versión publicada y revisa los cambios en Git antes de subirlos a GitHub.
 
-Para continuar el proyecto, revisaremos primero el contenido y el diseño con Marco y Manu. Los datos reales y cualquier sistema de reservas se definirán más adelante.
+Portafolio publicado anteriormente en https://marco-webs.github.io/portafolio/
 
-Pruebas adicionales desde la carpeta principal
-
-    node pruebas/cuerpo_y_loto.cjs
-
-## WhatsApp de Cuerpo y Loto
-
-La sección de contacto prepara mensajes de cita o información. El número de Manu está configurado en proyectos/Cuerpo_y_Loto/js/configuracion.js. El número internacional se escribe solo con dígitos, sin + ni espacios. El visitante revisa y envía el mensaje desde WhatsApp. El número será visible en el código si se publica la web.
-
-Prueba adicional con Node.js
-
-    node pruebas/whatsapp.cjs
-
-## Dirección independiente de Cuerpo y Loto
-
-La web de masajes funciona por sí sola desde proyectos/Cuerpo_y_Loto/index.html. Para darle una dirección independiente con GitHub Pages, publica el contenido de proyectos/Cuerpo_y_Loto en la raíz de un repositorio dedicado, por ejemplo cuerpo-y-loto. El index.html, css, js e imagenes deben quedar en la raíz de ese repositorio.
-
-Publica el portafolio en otro repositorio con esta carpeta como raíz. En cada repositorio, abre Settings → Pages y selecciona Deploy from a branch, la rama main y / (root). GitHub mostrará la dirección de cada sitio cuando termine la publicación.
-
-La tarjeta de Cuerpo y Loto usa por ahora la ruta local. Cuando GitHub muestre la dirección de la web de masajes, desde la raíz del portafolio puedes enlazarla con
-
-    py herramientas/vincular_cuerpo_y_loto.py --url https://USUARIO.github.io/cuerpo-y-loto/
-
-Sustituye USUARIO por tu usuario real y usa la dirección que indique GitHub. Para volver a la ruta local
-
-    py herramientas/vincular_cuerpo_y_loto.py --local
-
-Los dos repositorios requieren actualizar sus archivos al cambiar la web. GitHub Pages puede ser público aunque el repositorio sea privado. El teléfono de Manu aparece en js/configuracion.js y será visible para quienes visiten la web publicada.
+Repositorio https://github.com/marco-webs/portafolio

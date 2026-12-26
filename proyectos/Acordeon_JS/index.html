@@ -126,8 +126,11 @@
         text-decoration: underline;
       }
     </style>
-  </head>
+    <link rel="stylesheet" href="../portfolio-return.css">
+  <script defer src="../portfolio-return.js"></script>
+</head>
   <body>
+  <div class="portfolio-return" data-portfolio-return hidden><a href="../../index.html#proyectos"><span aria-hidden="true">←</span> Volver al portafolio</a></div>
     <h1>Acordeón dinámico con JavaScript</h1>
 
     <button class="boton">Mostrar sección 1</button>
@@ -245,8 +248,6 @@ botones.forEach((boton, index) =&gt; {
 });</code></pre>
       </div>
     </section>
-
-    <a class="volver" href="../../index.html">← Volver al portafolio</a>
 
     <script>
       const botones = document.querySelectorAll('.boton');

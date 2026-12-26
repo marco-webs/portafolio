@@ -1,7 +1,18 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Web Costita | Marco Jiménez</title><link rel="stylesheet" href="../../style.css"></head>
-<body><main class="contenedor seccion"><h1>Web Costita</h1>
-<p>Proyecto de web para un pintor autónomo, con galería de trabajos y contacto directo.</p>
-<p>La demostración original está pendiente de incorporar.</p>
-<p><a href="../../index.html#proyectos">← Volver a proyectos</a></p></main></body></html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brocha Viva</title>
+  <script>
+    const destino = new URL("../Brocha_Viva/index.html", location.href);
+    if (new URLSearchParams(location.search).get("origen") === "portafolio") {
+      destino.searchParams.set("origen", "portafolio");
+    }
+    location.replace(destino.href);
+  </script>
+</head>
+<body>
+  <p>El proyecto ahora se llama <a href="../Brocha_Viva/index.html">Brocha Viva</a>.</p>
+</body>
+</html>

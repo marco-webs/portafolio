@@ -1,20 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Marco Jiménez. Proyectos de desarrollo web frontend con HTML, CSS y JavaScript.">
   <title>Marco Jiménez — Portafolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="header">
     <div class="contenedor header-container">
-      <div class="logo-container">
+      <div>
         <h1 class="logo">Marco Jiménez</h1>
-        <p class="subtitulo">Diseño y desarrollo web orientado a resultados</p>
+        <p class="subtitulo">Desarrollo web frontend</p>
       </div>
-
-      <nav class="nav">
+      <nav class="nav" aria-label="Navegación principal">
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#codigo">Código</a>
@@ -23,95 +24,71 @@
     </div>
   </header>
 
-  <main>
-
-
-
-
+  <main id="contenido" tabindex="-1">
     <section id="sobre-mi" class="contenedor seccion">
+      <p class="etiqueta-seccion">Presentación</p>
       <h2>Sobre mí</h2>
-
-
-
+      <p class="introduccion">Soy Marco Jiménez, desarrollador frontend en formación. Creo interfaces adaptables con HTML, CSS y JavaScript y compruebo su funcionamiento con pruebas.</p>
       <div class="acordeon">
-  <button class="pregunta">
-    ¿Quién soy?
-    <span class="icono">+</span>
-  </button>
-  <div class="respuesta">
-    <p>
-      Soy Marco Jiménez, desarrollador frontend en formación, centrado en aprender con práctica real y en construir proyectos funcionales paso a paso.
-    </p>
-  </div>
-
-  <button class="pregunta">
-    ¿Qué puedo aportar?
-    <span class="icono">+</span>
-  </button>
-  <div class="respuesta">
-    <p>
-      Puedo aportar compromiso, aprendizaje constante, atención al detalle y ganas reales de crear interfaces claras, útiles y bien construidas.
-    </p>
-  </div>
-</div>
-
+        <details>
+          <summary>¿Qué estoy aprendiendo?</summary>
+          <p>Estoy reforzando la accesibilidad, la depuración con herramientas del navegador y el uso de Git para mantener mis proyectos.</p>
+        </details>
+        <details>
+          <summary>¿Qué puedo aportar?</summary>
+          <p>Puedo maquetar páginas adaptables, añadir interacciones con JavaScript y revisar enlaces, formularios y detalles de uso. Documentaré las decisiones para facilitar el mantenimiento.</p>
+        </details>
+      </div>
     </section>
 
     <section id="proyectos" class="contenedor seccion">
-       <h2>Proyectos</h2>
+      <p class="etiqueta-seccion">Trabajo seleccionado</p>
+      <h2>Proyectos</h2>
+      <div class="projects-grid">
+        <a class="project-card" href="proyectos/Web_Comercial/index.html?origen=portafolio">
+          <div class="card-tags"><span class="tag">Servicios</span><span class="tag">Web Comercial</span></div>
+          <h3>PideTuWeb</h3>
+          <p>Diseño, desarrollo y publicación de webs a medida con proyectos y consultas interactivas.</p>
+          <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="project-card" href="proyectos/Cuerpo_y_Loto/index.html?origen=portafolio">
+          <span class="tag">Propuesta</span>
+          <h3>Cuerpo y Loto</h3>
+          <p>Web adaptable de masajes con servicios y preparación de solicitudes por WhatsApp. Proyecto conceptual.</p>
+          <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="project-card" href="proyectos/Brocha_Viva/index.html?origen=portafolio">
+          <span class="tag">Negocio local</span>
+          <h3>Brocha Viva</h3>
+          <p>Propuesta de pintura y acabados con servicios, galería de referencias y preparación de presupuestos.</p>
+          <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="project-card" href="proyectos/contador/index.html?origen=portafolio">
+          <span class="tag">JavaScript</span>
+          <h3>Contador interactivo</h3>
+          <p>Contador con límites, historial de cambios y guardado local cuando el navegador lo permite.</p>
+          <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="project-card" href="proyectos/Beauty_Venus_Propuesta/index.html?origen=portafolio">
+          <span class="tag">Maqueta</span>
+          <h3>Beauty Venus</h3>
+          <p>Propuesta de tienda de moda con catálogo y carrito de demostración.</p>
+          <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="project-card" href="proyectos/Acordeon_JS/index.html?origen=portafolio">
+          <span class="tag">JavaScript</span>
+          <h3>Acordeón JS</h3>
+          <p>Ejercicio de secciones desplegables y visor de código para explorar la interacción.</p>
+          <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
 
-  <div class="projects-grid">
-    <a href="proyectos/Web_Comercial/index.html" class="project-card">
-      <span class="tag">Servicios</span>
-      <h3>Web Comercial</h3>
-      <p>Presentación de servicios de creación de páginas web para negocios y autónomos.</p>
-    </a>
-    <a id="proyecto-cuerpo-y-loto" href="proyectos/Cuerpo_y_Loto/index.html" class="project-card">
-      <span class="tag">Diseño web</span>
-      <h3>Cuerpo y Loto</h3>
-      <p>Propuesta de web para masajes relajantes con servicios y una solicitud de cita de ejemplo.</p>
-    </a>
-    <a href="proyectos/CostitaWeb/index.html" class="project-card">
-      <span class="tag">Cliente real</span>
-      <h3>Web Costita</h3>
-      <span class="project-note">Ficha pendiente de completar</span>
-      <p>
-        Página web para pintor autónomo con galería de trabajos y contacto directo por WhatsApp.
-      </p>
-    </a>
-
-    <a href="proyectos/Beauty_Venus_Propuesta/index.html" class="project-card">
-      <span class="tag">Maqueta</span>
-      <h3>Beauty Venus</h3>
-      <p>
-        Estructura inicial de una tienda online de moda femenina con enfoque en conversión.
-      </p>
-    </a>
-
-   <a href="./proyectos/Acordeon_JS/index.html" class="project-card">
-  <span class="tag">JavaScript</span>
-  <h3>Acordeón JS</h3>
-  <p>
-    Proyecto interactivo con secciones desplegables, animación suave y cambio dinámico de texto en los botones.
-  </p>
-</a>
-   
-
-    <a href="proyectos/contador/index.html" class="project-card">
-      <span class="tag">JavaScript</span>
-      <h3>Contador Interactivo</h3>
-      <p>
-        Contador con límites, historial de clics y almacenamiento persistente usando localStorage.
-      </p>
-    </a>
-
-  </div>
-</section>
-    
     <section id="codigo" class="contenedor seccion">
+      <p class="etiqueta-seccion">Código fuente</p>
       <h2>Código del portafolio</h2>
-      <p>Consulta los archivos de esta versión del portafolio.</p>
-      <div class="source-tabs" aria-label="Archivos de código">
+      <p>Explora los archivos de esta versión del portafolio.</p>
+      <div class="source-tabs" role="group" aria-label="Seleccionar archivo de código">
         <button type="button" data-file="vista" aria-pressed="true">Vista</button>
         <button type="button" data-file="html" aria-pressed="false">HTML</button>
         <button type="button" data-file="css" aria-pressed="false">CSS</button>
@@ -119,39 +96,30 @@
       </div>
       <div class="source-panel">
         <p id="source-description" aria-live="polite">Selecciona un archivo para consultar su código.</p>
-        <pre id="source-pre" hidden><code id="source-code"></code></pre>
+        <pre id="source-pre" tabindex="0" aria-label="Código del archivo seleccionado" hidden><code id="source-code"></code></pre>
       </div>
+      <noscript><p>Activa JavaScript para usar el visor de código.</p></noscript>
     </section>
   </main>
 
   <footer id="contacto" class="footer">
     <div class="contenedor footer-contenido">
+      <div><h2>Portafolio</h2><p>Proyectos de desarrollo web y prácticas de aprendizaje.</p></div>
       <div>
-        <h3>Portafolio</h3>
-        <p>Proyectos de desarrollo web y prácticas de aprendizaje.</p>
-      </div>
-
-      <div>
-        <h3>Recursos</h3>
+        <h2>Recursos</h2>
         <ul>
           <li><a href="#sobre-mi">Sobre mí</a></li>
           <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#codigo">Código</a></li>
         </ul>
       </div>
-
       <div>
-        <h3>Contacto</h3>
-        <p>Email: marco.jimenez.abadia@gmail.com</p>
-        <p> LinkedIn: 
-           <a href="https://www.linkedin.com/in/marco-antonio-jimenez-abadia/" target="_blank" rel="noopener noreferrer">
-           marco-antonio-jimenez-abadia</a>
-        </p>
-  
+        <h2>Contacto</h2>
+        <p><a href="mailto:marco.jimenez.abadia@gmail.com">marco.jimenez.abadia@gmail.com</a></p>
+        <p><a href="https://www.linkedin.com/in/marco-antonio-jimenez-abadia/">LinkedIn de Marco Jiménez</a></p>
       </div>
     </div>
   </footer>
-
   <script src="source-data.js"></script>
   <script src="app.js"></script>
 </body>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-labelledby="titulo"><title id="titulo">PideTuWeb</title>
+<path fill="#14243a" fill-rule="evenodd" d="M12 5h31c11 0 17 7 17 18v15c0 11-7 18-18 18H27l-5-8h19c7 0 10-4 10-11V23c0-6-3-9-9-9H13c-5 0-7 3-7 8v17L1 35V19C1 10 5 5 12 5Zm0 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/>
+<path fill="#14243a" d="m23 25 21 10-10 4 5 8-5 3-5-9-5 6z"/>
+<path fill="#009b87" d="m1 34 31 22L5 63c-3 1-4-1-4-4z"/>
+<text x="70" y="46" font-family="system-ui,Arial,sans-serif" font-size="35" font-weight="750" letter-spacing="-2" fill="#14243a">PideTu<tspan fill="#008c79">Web</tspan></text>
+</svg>
