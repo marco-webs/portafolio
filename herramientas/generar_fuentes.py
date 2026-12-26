@@ -21,9 +21,9 @@ generar(root / "proyectos/contador/fuentes.js", "CONTADOR_FUENTES",
 base = root / "proyectos/Web_Comercial"
 archivos_pidetuweb = {
     "html": ["index.html"],
-    "css": ["css/style.css", "../portfolio-return.css"],
+    "css": ["css/style.css", "../portfolio-return.css", "../movil.css"],
     "js": ["app.js", "js/tema.js", "js/contacto.js", "js/navegacion.js",
-           "js/sonido.js", "js/visor.js", "../portfolio-return.js"],
+           "js/sonido.js", "js/visor.js", "../portfolio-return.js", "../movil.js"],
 }
 fuentes = [
     {"tipo": tipo, "ruta": ruta, "codigo": (base / ruta).read_text(encoding="utf-8")}

@@ -1,6 +1,6 @@
 # Portafolio de Marco
 
-Versión 8 de trabajo. Esta copia es local y todavía no se ha publicado.
+Versión 9 de trabajo. Mejoras móviles pendientes de publicar.
 
 ## Abrir en Windows
 
@@ -77,3 +77,16 @@ La misma utilidad regenera el visor del contador.
 Portafolio publicado anteriormente en https://marco-webs.github.io/portafolio/
 
 Repositorio https://github.com/marco-webs/portafolio
+
+
+## Mejoras para móvil
+
+El portafolio y Beauty Venus incorporan un menú desplegable compacto. Los proyectos comparten estilos móviles para evitar desbordamientos de controles y ajustar los saltos a la altura de la cabecera. La barra de regreso conserva su comportamiento según el origen del acceso.
+
+Los archivos proyectos/movil.css y proyectos/movil.js contienen los estilos y la medición de la cabecera. El JavaScript utiliza ResizeObserver cuando está disponible y vuelve a medir al cambiar el tamaño de la ventana.
+
+Para comprobar la navegación en Chromium con Playwright instalado, ejecuta
+
+    node pruebas/movil.cjs
+
+Si usas un Chromium instalado por separado, indica su ruta mediante la variable de entorno CHROMIUM_PATH. Las pruebas cubren anchos de 320, 390 y 760 píxeles. La comprobación visual en navegador queda pendiente si no hay Chromium disponible.

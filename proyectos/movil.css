@@ -1,0 +1,67 @@
+/* Navegación móvil compartida. Los estilos de escritorio se conservan. */
+.menu-movil { display: none; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: calc(var(--cabecera-movil, 68px) + 10px); }
+  .portfolio-page .header, .beauty-page .header {
+    position: sticky; top: 0; z-index: 15; padding: 8px 0;
+  }
+  .portfolio-page .header-container, .beauty-page .header-contenido {
+    display: flex; flex-wrap: nowrap; justify-content: space-between;
+    align-items: center; gap: 8px; padding: 0; min-height: 48px;
+  }
+  .portfolio-page .header .nav, .beauty-page .header .nav,
+  .beauty-page .header .boton-header { display: none; }
+  .portfolio-page .logo { font-size: 1.35rem; }
+  .portfolio-page .subtitulo { margin: 0; font-size: .73rem; line-height: 1.3; }
+  .beauty-page .mini-carrito { width: auto; margin: 0 0 0 auto; }
+  .menu-movil { display: block; position: relative; }
+  .menu-movil summary {
+    cursor: pointer; list-style: none; border: 1px solid currentColor;
+    border-radius: 10px; padding: 8px 12px; font-size: .94rem;
+    font-weight: 650; min-height: 44px; display: flex; align-items: center; gap: 7px;
+  }
+  .menu-movil summary::-webkit-details-marker { display: none; }
+  .menu-movil summary::after { content: "⌄"; }
+  .menu-movil[open] summary::after { content: "⌃"; }
+  .menu-movil nav {
+    position: absolute; top: calc(100% + 6px); right: 0;
+    width: min(230px, calc(100vw - 32px)); padding: 8px;
+    background: #fff; color: #172738; border: 1px solid #cbd9dc;
+    border-radius: 12px; box-shadow: 0 10px 24px #14273826;
+    max-height: 65vh; max-height: 65dvh; overflow-y: auto;
+  }
+  .menu-movil nav a, .mobile-nav nav a, .nav-movil nav a {
+    display: flex; align-items: center; min-height: 44px; padding: 8px 12px;
+    text-decoration: none; border-radius: 7px;
+  }
+  .menu-movil nav a:hover, .menu-movil nav a:focus-visible { background: #e4f2ee; }
+  .site-header .mobile-nav summary, .cabecera .nav-movil summary {
+    min-height: 44px; display: flex; align-items: center;
+  }
+  .site-header .mobile-nav nav, .cabecera .nav-movil nav {
+    max-height: 65vh; max-height: 65dvh; overflow-y: auto;
+  }
+  .portfolio-page .seccion { padding: 22px 0; }
+  .portfolio-page .project-card { min-height: 0; }
+  .portfolio-page .projects-grid { gap: 14px; }
+  .beauty-page .hero-texto h1 { font-size: clamp(1.8rem, 7vw, 2.8rem); }
+  .beauty-page .tarjeta-imagen.principal { min-height: 240px; }
+  .code-page, .source-panel, .source-panel pre, .wrap, .contenedor,
+  .envoltorio { min-width: 0; }
+  pre { max-width: 100%; overflow-x: auto; }
+  input, select, textarea { max-width: 100%; }
+}
+@media (max-width: 420px) {
+  .site-header .header-inner { gap: 5px; }
+  .site-header .header-tools { gap: 4px; }
+  .site-header .mobile-nav summary { padding-inline: 5px; }
+  .site-header .mobile-nav nav { right: 0; left: auto; width: min(230px, calc(100vw - 32px)); z-index: 8; }
+  .beauty-page .header .logo { font-size: 1rem; }
+  .beauty-page .mini-carrito { min-height: 40px; padding: 5px 9px; }
+}
+@media (max-width: 560px) {
+  body.demo { min-height: 100dvh; height: auto; justify-content: flex-start; padding: 14px; }
+  body.demo .container { max-width: 100%; padding: 18px; }
+  body.demo .botones button, body.demo .reset { margin: 4px; }
+  body.demo .mini-nav { gap: 7px; }
+}
