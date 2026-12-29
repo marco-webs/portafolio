@@ -14,7 +14,7 @@ const proyecto = pathToFileURL(path.join(raiz, "proyectos/Brocha_Viva/index.html
       const pagina = await navegador.newPage({ viewport: { width, height: 900 } });
       const errores = [];
       pagina.on("pageerror", e => errores.push(e.message));
-      await pagina.goto(proyecto);
+      await pagina.goto(proyecto + "?origen=portafolio");
       assert(await pagina.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "Desbordamiento " + width);
       assert(await pagina.locator(".hero-art img").evaluate(img => img.complete && img.naturalWidth > 0));
       if (width <= 740) {
@@ -38,7 +38,8 @@ const proyecto = pathToFileURL(path.join(raiz, "proyectos/Brocha_Viva/index.html
       assert((await pagina.locator("#mensaje").inputValue()).includes("Marchena"));
       assert(await pagina.locator("#enviar").isHidden());
       await pagina.locator(".bar-inner a").click();
-      assert.equal(pagina.url(), portada + "#proyectos");
+      assert.equal(pagina.url(), portada);
+      assert.equal(await pagina.evaluate(() => window.scrollY), 0);
       assert.deepEqual(errores, []);
       await pagina.close();
     }

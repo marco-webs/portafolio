@@ -1,5 +1,10 @@
 (function () {
   "use strict";
+  // El visor didáctico solo se activa cuando el regreso al portafolio está visible.
+  const regreso = document.querySelector("[data-portfolio-return]");
+  const seccion = document.querySelector("#codigo");
+  if (!regreso || regreso.hidden || !seccion) return;
+  seccion.hidden = false;
   const pestañas = [...document.querySelectorAll("[data-source]")];
   const panel = document.querySelector("#source-panel");
   const vista = document.querySelector("#source-overview");

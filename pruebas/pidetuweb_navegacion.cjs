@@ -30,6 +30,10 @@ assert.equal(raiz.style["--header-height"],"76px");
 assert.equal(raiz.style["--return-height"],"42px");
 secciones[1].top=76; ventana.eventos.scroll.forEach(fn=>fn());
 assert.equal(enlaces[0].attrs["aria-current"],"location");
+// Un visor oculto no puede alterar la sección activa.
+secciones[5].hidden=true; secciones[5].top=0;
+ventana.eventos.scroll.forEach(fn=>fn());
+assert.equal(enlaces[0].attrs["aria-current"],"location");
 regreso.hidden=true; ventana.eventos.resize.forEach(fn=>fn());
 assert.equal(raiz.style["--return-height"],"0px");
 let cancelado=false;

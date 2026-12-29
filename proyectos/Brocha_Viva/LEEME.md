@@ -22,7 +22,7 @@ Las cuatro fotografías proceden del borrador aportado. Son referencias visuales
 
 ## Integración independiente
 
-Dentro del portafolio, el enlace de retorno es `../../index.html#proyectos`. Si alojas solo esta carpeta, cambia ese enlace en la barra superior y el pie por la dirección del portafolio publicado.
+Dentro del portafolio, el enlace de retorno es `../../index.html`. Si alojas solo esta carpeta, cambia ese enlace en la barra superior y el pie por la dirección del portafolio publicado.
 
 ## Archivos
 

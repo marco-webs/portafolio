@@ -29,8 +29,8 @@ const buscar = s => {
   if (!elementos.has(s)) elementos.set(s, new Elemento());
   return elementos.get(s);
 };
-const botones = ["todos","servicios","moda"].map(filter => new Elemento({filter}));
-const tarjetas = ["servicios","moda","servicios"].map(category => new Elemento({category, detail:"Detalle"}));
+const botones = ["todos","servicios","comercio"].map(filter => new Elemento({filter}));
+const tarjetas = ["servicios","comercio","servicios"].map(category => new Elemento({category, detail:"Detalle"}));
 const servicio = new Elemento({servicio:"landing"});
 const botonDetalle = new Elemento();
 const camposTarjeta = {"h3":{textContent:"Cuerpo y Loto"}, ".category":{textContent:"Servicios"}, ".card-actions a":{href:"https://example.com/"}};
@@ -56,6 +56,10 @@ vm.runInNewContext(fs.readFileSync(require.resolve("../proyectos/Web_Comercial/a
 botones[1].emitir("click");
 assert.deepEqual(tarjetas.map(t => t.hidden), [false,true,false]);
 assert.equal(botones[1].attrs["aria-pressed"], "true");
+botones[2].emitir("click");
+assert.deepEqual(tarjetas.map(t => t.hidden), [true,false,true]);
+botones[0].emitir("click");
+assert.deepEqual(tarjetas.map(t => t.hidden), [false,false,false]);
 botonDetalle.emitir("click");
 assert.equal(dialogo.abierto, true);
 assert.equal(dialogCampos.get("#dialog-title").textContent, "Cuerpo y Loto");

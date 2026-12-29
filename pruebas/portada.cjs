@@ -9,11 +9,13 @@ const botones = ["vista", "html", "css", "js"].map(file => ({
   setAttribute(nombre, valor) { this.attrs[nombre] = valor; }
 }));
 const elementos = {
+  "#tema": { querySelector: () => ({}), addEventListener() {}, setAttribute() {} },
   "#source-description": {}, "#source-pre": { hidden: true }, "#source-code": {}
 };
 const contexto = {
   document: {
-    querySelectorAll: () => botones,
+    querySelectorAll: selector => selector === "[data-file]" ? botones : [],
+    documentElement: { dataset: {theme: "sistema"} },
     querySelector: selector => elementos[selector]
   }
 };

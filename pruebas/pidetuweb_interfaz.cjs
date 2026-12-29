@@ -37,7 +37,14 @@ async function probar() {
     createElement:() => new Elemento()};
   let copiado = "";
   const ventana = {PIDETUWEB_FUENTES:fuentes.PIDETUWEB_FUENTES};
+  buscar("[data-portfolio-return]").hidden = true;
+  buscar("#codigo").hidden = true;
+  ejecutar("js/visor.js", {document:doc, window:ventana});
+  assert.equal(buscar("#codigo").hidden, true);
+  assert.equal(pestañas[2].eventos.click, undefined);
+  buscar("[data-portfolio-return]").hidden = false;
   ejecutar("js/visor.js", {document:doc, window:ventana, navigator:{clipboard:{writeText:async t => {copiado=t;}}}});
+  assert.equal(buscar("#codigo").hidden, false);
   pestañas[2].emitir("click");
   assert.equal(buscar("#source-panel").attrs["aria-labelledby"], "tab-css");
   assert.equal(buscar("#source-code").textContent, fs.readFileSync(path.join(base,"css/style.css"),"utf8"));

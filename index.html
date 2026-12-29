@@ -1,58 +1,75 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="sistema">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portafolio de Marco Jiménez. Proyectos de desarrollo web frontend con HTML, CSS y JavaScript.">
   <title>Marco Jiménez — Portafolio</title>
-  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const tema = localStorage.getItem("portafolio-tema");
+      if (["claro", "oscuro", "sistema"].includes(tema)) document.documentElement.dataset.theme = tema;
+    } catch {}
+  </script>
   <link rel="stylesheet" href="proyectos/movil.css">
+  <link rel="stylesheet" href="style.css">
   <script defer src="proyectos/movil.js"></script>
 </head>
 <body class="portfolio-page">
   <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="header">
     <div class="contenedor header-container">
-      <div>
+      <div class="identidad">
         <h1 class="logo">Marco Jiménez</h1>
         <p class="subtitulo">Desarrollo web frontend</p>
       </div>
       <nav class="nav" aria-label="Navegación principal">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#codigo">Código</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a>
       </nav>
+      <div class="header-tools">
+        <button id="tema" class="tool" type="button" aria-label="Tema: sistema. Cambiar tema" title="Cambiar tema"><span aria-hidden="true">◐</span><span class="tool-label">Sistema</span></button>
+        <button id="sonido" class="tool" type="button" aria-pressed="false" aria-label="Activar sonido" title="Activar sonido"><span aria-hidden="true">♪</span><span class="tool-label">Sonido</span></button>
+      </div>
       <details class="menu-movil">
         <summary>Menú</summary>
-        <nav aria-label="Navegación móvil">
-          <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a>
-          <a href="#codigo">Código</a><a href="#contacto">Contacto</a>
-        </nav>
+        <nav aria-label="Navegación móvil"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav>
       </details>
     </div>
   </header>
 
   <main id="contenido" tabindex="-1">
-    <section id="sobre-mi" class="contenedor seccion">
-      <p class="etiqueta-seccion">Presentación</p>
-      <h2>Sobre mí</h2>
-      <p class="introduccion">Soy Marco Jiménez, desarrollador frontend en formación. Creo interfaces adaptables con HTML, CSS y JavaScript y compruebo su funcionamiento con pruebas.</p>
-      <div class="acordeon">
-        <details>
-          <summary>¿Qué estoy aprendiendo?</summary>
-          <p>Estoy reforzando la accesibilidad, la depuración con herramientas del navegador y el uso de Git para mantener mis proyectos.</p>
+    <section id="sobre-mi" class="contenedor seccion perfil">
+      <div class="perfil-texto">
+        <h2>Sobre mí</h2>
+        <p class="introduccion">Soy Marco Jiménez, desarrollador frontend. Diseño y desarrollo interfaces web adaptables, interactivas y funcionales con HTML, CSS y JavaScript, prestando especial atención a la usabilidad y a la experiencia de usuario.</p>
+      </div>
+      <div class="acordeon" data-perfil-acordeon>
+        <details name="perfil">
+          <summary>Competencias y tecnologías</summary>
+          <div class="perfil-panel">
+            <dl class="competencias">
+              <div><dt>Desarrollo frontend</dt><dd>HTML semántico, CSS y JavaScript.</dd></div>
+              <div><dt>Diseño responsive</dt><dd>Adaptación a móviles, tabletas y ordenadores.</dd></div>
+              <div><dt>Interactividad</dt><dd>Manipulación del DOM, eventos y almacenamiento local.</dd></div>
+              <div><dt>Experiencia de usuario</dt><dd>Usabilidad, accesibilidad y navegación intuitiva.</dd></div>
+              <div><dt>Herramientas de desarrollo</dt><dd>Visual Studio Code, Git, GitHub y herramientas de depuración del navegador.</dd></div>
+              <div><dt>Integración de inteligencia artificial</dt><dd>Apoyo al desarrollo y al aprendizaje tecnológico.</dd></div>
+            </dl>
+            <button type="button" class="perfil-cerrar" data-perfil-cerrar hidden aria-label="Cerrar competencias y tecnologías">Cerrar <span aria-hidden="true">⌃</span></button>
+          </div>
         </details>
-        <details>
-          <summary>¿Qué puedo aportar?</summary>
-          <p>Puedo maquetar páginas adaptables, añadir interacciones con JavaScript y revisar enlaces, formularios y detalles de uso. Documentaré las decisiones para facilitar el mantenimiento.</p>
+        <details name="perfil">
+          <summary>Más allá del código</summary>
+          <div class="perfil-panel">
+            <p class="perfil-principio">Siempre hay una forma mejor de hacerlo.</p>
+            <p>Me gusta cuestionar lo establecido, explorar alternativas y encontrar soluciones más sencillas, intuitivas y eficaces. No me conformo con que algo funcione: también me interesa entender cómo funciona y cómo podría mejorarse.</p>
+            <button type="button" class="perfil-cerrar" data-perfil-cerrar hidden aria-label="Cerrar Más allá del código">Cerrar <span aria-hidden="true">⌃</span></button>
+          </div>
         </details>
       </div>
     </section>
-
     <section id="proyectos" class="contenedor seccion">
-      <p class="etiqueta-seccion">Trabajo seleccionado</p>
-      <h2>Proyectos</h2>
+      <div class="section-heading"><h2>Proyectos</h2><button class="text-button" type="button" data-dialog="codigo">Ver código del portafolio <span aria-hidden="true">↗</span></button></div>
       <div class="projects-grid">
         <a class="project-card" href="proyectos/Web_Comercial/index.html?origen=portafolio">
           <div class="card-tags"><span class="tag">Servicios</span><span class="tag">Web Comercial</span></div>
@@ -72,63 +89,63 @@
           <p>Propuesta de pintura y acabados con servicios, galería de referencias y preparación de presupuestos.</p>
           <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
         </a>
-        <a class="project-card" href="proyectos/contador/index.html?origen=portafolio">
-          <span class="tag">JavaScript</span>
-          <h3>Contador interactivo</h3>
-          <p>Contador con límites, historial de cambios y guardado local cuando el navegador lo permite.</p>
-          <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
-        </a>
         <a class="project-card" href="proyectos/Beauty_Venus_Propuesta/index.html?origen=portafolio">
           <span class="tag">Maqueta</span>
           <h3>Beauty Venus</h3>
           <p>Propuesta de tienda de moda con catálogo y carrito de demostración.</p>
           <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
         </a>
-        <a class="project-card" href="proyectos/Acordeon_JS/index.html?origen=portafolio">
-          <span class="tag">JavaScript</span>
-          <h3>Acordeón JS</h3>
-          <p>Ejercicio de secciones desplegables y visor de código para explorar la interacción.</p>
-          <span class="abrir">Ver proyecto <span aria-hidden="true">→</span></span>
-        </a>
-      </div>
-    </section>
 
-    <section id="codigo" class="contenedor seccion">
-      <p class="etiqueta-seccion">Código fuente</p>
-      <h2>Código del portafolio</h2>
-      <p>Explora los archivos de esta versión del portafolio.</p>
-      <div class="source-tabs" role="group" aria-label="Seleccionar archivo de código">
-        <button type="button" data-file="vista" aria-pressed="true">Vista</button>
-        <button type="button" data-file="html" aria-pressed="false">HTML</button>
-        <button type="button" data-file="css" aria-pressed="false">CSS</button>
-        <button type="button" data-file="js" aria-pressed="false">JS</button>
+        <button type="button" class="project-card" data-dialog="roce" aria-haspopup="dialog">
+          <span class="card-tags"><span class="tag">Aplicación web</span><span class="tag tag-restricted">Acceso restringido</span></span>
+          <span class="card-title">Roce</span>
+          <span class="card-description">Aplicación web interactiva desarrollada con JavaScript, diseñada para móviles y escritorio, con acceso mediante autorización personal.</span>
+          <span class="abrir">Solicitar acceso <span aria-hidden="true">→</span></span>
+        </button>
+        <button type="button" class="project-card" data-dialog="laboratorio" aria-haspopup="dialog">
+          <span class="tag">JavaScript</span>
+          <span class="card-title">Laboratorio JS</span>
+          <span class="card-description">Prácticas iniciales de JavaScript: lógica, eventos e interacción con la interfaz.</span>
+          <span class="abrir">Ver ejercicios <span aria-hidden="true">→</span></span>
+        </button>
       </div>
-      <div class="source-panel">
-        <p id="source-description" aria-live="polite">Selecciona un archivo para consultar su código.</p>
-        <pre id="source-pre" tabindex="0" aria-label="Código del archivo seleccionado" hidden><code id="source-code"></code></pre>
-      </div>
-      <noscript><p>Activa JavaScript para usar el visor de código.</p></noscript>
     </section>
   </main>
-
   <footer id="contacto" class="footer">
     <div class="contenedor footer-contenido">
-      <div><h2>Portafolio</h2><p>Proyectos de desarrollo web y prácticas de aprendizaje.</p></div>
-      <div>
-        <h2>Recursos</h2>
-        <ul>
-          <li><a href="#sobre-mi">Sobre mí</a></li>
-          <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#codigo">Código</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Contacto</h2>
-        <p><a href="mailto:marco.jimenez.abadia@gmail.com">marco.jimenez.abadia@gmail.com</a></p>
-        <p><a href="https://www.linkedin.com/in/marco-antonio-jimenez-abadia/">LinkedIn de Marco Jiménez</a></p>
-      </div>
+      <div><h2>Contacto</h2><p>¿Hablamos de una oportunidad de desarrollo web?</p></div>
+      <div class="contact-links"><a href="mailto:marco.jimenez.abadia@gmail.com">marco.jimenez.abadia@gmail.com</a><a href="https://www.linkedin.com/in/marco-antonio-jimenez-abadia/">LinkedIn de Marco Jiménez ↗</a></div>
     </div>
   </footer>
+
+  <dialog id="laboratorio" aria-labelledby="laboratorio-titulo">
+    <div class="dialog-heading"><h2 id="laboratorio-titulo">Laboratorio JS</h2><button class="close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <p>Explora dos prácticas de interacción con JavaScript.</p>
+    <div class="exercise-list">
+      <a href="proyectos/contador/index.html?origen=portafolio"><strong>Contador interactivo</strong><span>Límites, historial y guardado local.</span><span class="exercise-action">Abrir ejercicio →</span></a>
+      <a href="proyectos/Acordeon_JS/index.html?origen=portafolio"><strong>Acordeón JS</strong><span>Secciones desplegables y eventos.</span><span class="exercise-action">Abrir ejercicio →</span></a>
+    </div>
+  </dialog>
+  <dialog id="roce" aria-labelledby="roce-titulo">
+    <div class="dialog-heading"><h2 id="roce-titulo">Acceso privado a Roce</h2><button class="close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <p>Roce es una aplicación web de acceso restringido. Si deseas conocerla, puedes contactar directamente conmigo a través de WhatsApp.</p>
+    <a class="primary" href="https://wa.me/34601863083?text=Hola%20Marco%2C%20me%20gustar%C3%ADa%20solicitar%20acceso%20a%20Roce." target="_blank" rel="noopener noreferrer">Solicitar por WhatsApp ↗</a>
+    <p class="nota">Se abrirá WhatsApp con un mensaje preparado. Tú decides si lo envías.</p>
+  </dialog>
+  <dialog id="codigo" class="code-dialog" aria-labelledby="codigo-titulo">
+    <div class="dialog-heading"><h2 id="codigo-titulo">Código del portafolio</h2><button class="close" type="button" data-close aria-label="Cerrar">×</button></div>
+    <div class="source-tabs" role="group" aria-label="Seleccionar archivo de código">
+      <button type="button" data-file="vista" aria-pressed="true">Vista</button>
+      <button type="button" data-file="html" aria-pressed="false">HTML</button>
+      <button type="button" data-file="css" aria-pressed="false">CSS</button>
+      <button type="button" data-file="js" aria-pressed="false">JS</button>
+    </div>
+    <div class="source-panel">
+      <p id="source-description" aria-live="polite">Selecciona un archivo para consultar su código.</p>
+      <pre id="source-pre" tabindex="0" aria-label="Código del archivo seleccionado" hidden><code id="source-code"></code></pre>
+    </div>
+  </dialog>
+  <noscript><p class="contenedor">Activa JavaScript para consultar el código, abrir el laboratorio o solicitar acceso a Roce. <a href="proyectos/contador/index.html?origen=portafolio">Contador</a> · <a href="proyectos/Acordeon_JS/index.html?origen=portafolio">Acordeón</a>.</p></noscript>
   <script src="source-data.js"></script>
   <script src="app.js"></script>
 </body>

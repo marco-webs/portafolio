@@ -145,12 +145,9 @@ h3 { font-size: 1.35rem; }
 .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .project-card { overflow: hidden; container-type: inline-size; display: flex; flex-direction: column; }
 .project-visual { padding: 1.3rem 1.5rem 0; background: var(--visual, #b9d8d1); min-height: 145px; overflow: hidden; }
-.visual-portfolio { --visual: #a9c8c3; }
 .visual-loto { --visual: #dfc5d5; }
 .visual-brocha { --visual: #e4c5a5; }
 .visual-moda { --visual: #dfc6ba; }
-.visual-acordeon { --visual: #b5c7e1; }
-.visual-count { --visual: #bbd5ad; }
 .mini-window { background: #f9fbfc; color: #14243a; border-radius: 10px 10px 0 0; min-height: 140px; box-shadow: 0 5px 20px rgb(20 36 58 / .16); }
 .mini-window > i { display: block; height: 22px; border-bottom: 1px solid #d5dfe2; background: radial-gradient(circle at 12px 11px,#df8b80 3px,transparent 4px),radial-gradient(circle at 22px 11px,#e6b968 3px,transparent 4px),radial-gradient(circle at 32px 11px,#6ba99a 3px,transparent 4px); }
 .mini-layout { position: relative; padding: 1rem; overflow: hidden; }

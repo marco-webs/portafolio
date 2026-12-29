@@ -41,7 +41,7 @@
     const limite = (cabecera ? cabecera.getBoundingClientRect().bottom : 0) + 2;
     let actual = "";
     secciones.forEach(seccion => {
-      if (seccion.getBoundingClientRect().top <= limite) actual = seccion.id;
+      if (!seccion.hidden && seccion.getBoundingClientRect().top <= limite) actual = seccion.id;
     });
     enlaces.forEach(enlace => {
       if (enlace.getAttribute("href") === "#" + actual) enlace.setAttribute("aria-current", "location");
